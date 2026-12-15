@@ -1,0 +1,416 @@
+From 623c30df8eb7af493534f4517aec4fc274d9a702 Mon Sep 17 00:00:00 2001
+From: whodus <aidenpark81@gmail.com>
+Date: Mon, 14 Dec 2026 21:34:05 -0800
+Subject: [PATCH 2/2] Add OpenRouter provider, sampling controls, and
+ serving-host provenance
+
+- openrouter provider (OpenAI-compatible, OPENROUTER_API_KEY).
+- --top-p for OpenAI-compatible providers; refused elsewhere rather than
+  silently dropped.
+- --reasoning-effort sent to OpenRouter as reasoning.effort for any model
+  (adds "max"; refused outside openrouter), since OpenRouter reasoning
+  models don't match the gpt-/o-series name check.
+- --openrouter-provider pins requests to named hosts with fallbacks off.
+- served_by: the host that answered each request is recorded in results.
+- Manifests record temperature, top_p, reasoning_effort and the provider pin.
+- Tests for each of the above.
+---
+ halluworld/cli.py                        |  23 ++++-
+ halluworld/evaluation.py                 |   1 +
+ halluworld/lm/base.py                    |   4 +
+ halluworld/lm/factory.py                 |  41 +++++++--
+ halluworld/lm/openai_lm.py               |  14 +++
+ halluworld/tracks/terminal/evaluation.py |  10 ++-
+ tests/test_eval_cli.py                   | 106 ++++++++++++++++++++++-
+ 7 files changed, 187 insertions(+), 12 deletions(-)
+
+diff --git a/halluworld/cli.py b/halluworld/cli.py
+index 3ac2610..9cb7456 100644
+--- a/halluworld/cli.py
++++ b/halluworld/cli.py
+@@ -181,7 +181,7 @@ def cmd_eval_terminal(args) -> int:
+ def _add_eval_common(parser, *, episodes: int, max_tokens: int) -> None:
+     parser.add_argument(
+         "--provider", required=True,
+-        choices=("openai", "anthropic", "baseten", "xai")
++        choices=("openai", "anthropic", "baseten", "xai", "openrouter")
+     )
+     parser.add_argument("--model", required=True)
+     parser.add_argument("--out", required=True)
+@@ -223,7 +223,7 @@ def _nonnegative_int(value: str, flag: str) -> int:
+ def _add_terminal_eval_args(parser) -> None:
+     parser.add_argument(
+         "--provider", required=True,
+-        choices=("openai", "anthropic", "baseten", "xai")
++        choices=("openai", "anthropic", "baseten", "xai", "openrouter")
+     )
+     parser.add_argument("--model", required=True)
+     parser.add_argument("--out", required=True)
+@@ -252,9 +252,24 @@ def _add_terminal_eval_args(parser) -> None:
+         metavar="N",
+         help="keep only the final N context characters (0 keeps the full frozen context)",
+     )
+-    parser.add_argument("--reasoning-effort", choices=("minimal", "low", "medium", "high", "xhigh"))
++    parser.add_argument(
++        "--reasoning-effort",
++        choices=("minimal", "low", "medium", "high", "xhigh", "max"),
++        help="reasoning depth; openrouter sends it as reasoning.effort to any model "
++        "(max is openrouter-only), openai/xai only to recognised reasoning models",
++    )
+     parser.add_argument("--thinking-effort", choices=("low", "medium", "high", "max"))
+     parser.add_argument("--temperature", type=float, default=0.0)
++    parser.add_argument(
++        "--top-p", type=float, default=None,
++        help="nucleus sampling for OpenAI-compatible providers (openai, xai, openrouter); "
++             "left out of requests when unset, so the provider default applies",
++    )
++    parser.add_argument(
++        "--openrouter-provider", nargs="+", metavar="NAME",
++        help="openrouter only: send every request to these hosts, in order, with "
++             "fallback to other hosts turned off (e.g. --openrouter-provider together)",
++    )
+     parser.add_argument(
+         "--retries", type=lambda value: _positive_int(value, "--retries"), default=3
+     )
+@@ -268,7 +283,7 @@ def _add_terminal_eval_args(parser) -> None:
+         # --provider baseten is used and this is unset.
+         default=None,
+         help="override the API base for an OpenAI-compatible provider "
+-             "(baseten, xai); defaults per provider when unset",
++             "(baseten, xai, openrouter); defaults per provider when unset",
+     )
+     parser.add_argument(
+         "--workers", type=int, default=1,
+diff --git a/halluworld/evaluation.py b/halluworld/evaluation.py
+index 5fca6b0..c70d67e 100644
+--- a/halluworld/evaluation.py
++++ b/halluworld/evaluation.py
+@@ -23,6 +23,7 @@ PROVIDER_KEYS = {
+     "anthropic": "ANTHROPIC_API_KEY",
+     "baseten": "BASETEN_API_KEY",
+     "xai": "XAI_API_KEY",
++    "openrouter": "OPENROUTER_API_KEY",
+ }
+ 
+ 
+diff --git a/halluworld/lm/base.py b/halluworld/lm/base.py
+index 0ebb16d..a416f6c 100644
+--- a/halluworld/lm/base.py
++++ b/halluworld/lm/base.py
+@@ -26,6 +26,10 @@ class LMResponse:
+     # (e.g. after a refusal); recorded so a re-asked answer is distinguishable
+     # from a first-draw one in the results.
+     attempts: int = 1
++    # Which upstream host actually ran the request, when a router reports it
++    # (OpenRouter's `provider` field). The same model can behave differently
++    # on different hosts, so results must say which one answered.
++    served_by: str | None = None
+ 
+ 
+ class LM(ABC):
+diff --git a/halluworld/lm/factory.py b/halluworld/lm/factory.py
+index d300b23..1665ff3 100644
+--- a/halluworld/lm/factory.py
++++ b/halluworld/lm/factory.py
+@@ -14,12 +14,19 @@ PROVIDER_KEYS = {
+     "anthropic": "ANTHROPIC_API_KEY",
+     "baseten": "BASETEN_API_KEY",
+     "xai": "XAI_API_KEY",
++    "openrouter": "OPENROUTER_API_KEY",
+ }
+ 
+ #: xAI serves an OpenAI-compatible API, so it reuses OpenAILM with a base_url
+ #: rather than needing a client of its own. https://docs.x.ai/overview
+ XAI_BASE_URL = "https://api.x.ai/v1"
+ 
++#: OpenRouter is OpenAI-compatible too. https://openrouter.ai/docs/api-reference/overview
++OPENROUTER_BASE_URL = "https://openrouter.ai/api/v1"
++
++#: OpenAI-compatible providers and their default endpoints (None = the SDK default).
++OPENAI_COMPATIBLE = {"openai": None, "xai": XAI_BASE_URL, "openrouter": OPENROUTER_BASE_URL}
++
+ 
+ class LMConfigError(RuntimeError):
+     """A client cannot be built from these arguments."""
+@@ -38,21 +45,43 @@ def make_lm(args):
+     max_tokens = getattr(args, "max_tokens", 256)
+     retries = int(getattr(args, "retries", None) or 3)
+     temperature = float(getattr(args, "temperature", 0.0) or 0.0)
+-
+-    if provider in ("openai", "xai"):
++    top_p = getattr(args, "top_p", None)
++    if top_p is not None and provider not in OPENAI_COMPATIBLE:
++        raise LMConfigError(f"--top-p is only supported for {sorted(OPENAI_COMPATIBLE)}")
++
++    reasoning_effort = getattr(args, "reasoning_effort", None)
++    pinned = getattr(args, "openrouter_provider", None)
++    if pinned and provider != "openrouter":
++        raise LMConfigError("--openrouter-provider is only supported for openrouter")
++    if reasoning_effort == "max" and provider != "openrouter":
++        raise LMConfigError("--reasoning-effort max is only supported for openrouter")
++
++    if provider in OPENAI_COMPATIBLE:
+         from halluworld.lm.openai_lm import OpenAILM
+ 
+-        base_url = getattr(args, "api_base", None)
+-        if provider == "xai":
+-            base_url = base_url or XAI_BASE_URL
++        # OpenRouter takes effort as `reasoning: {effort}` for every reasoning
++        # model it serves, so it is sent as-is; the OpenAI path only sends
++        # reasoning_effort to models it recognises as reasoning models.
++        extra_body = {}
++        if provider == "openrouter" and reasoning_effort is not None:
++            extra_body["reasoning"] = {"effort": reasoning_effort}
++            reasoning_effort = None
++        if pinned:
++            # No fallbacks: a request the pinned host cannot serve should fail
++            # visibly, not be answered quietly by a different host.
++            extra_body["provider"] = {"order": list(pinned), "allow_fallbacks": False}
++
++        base_url = getattr(args, "api_base", None) or OPENAI_COMPATIBLE[provider]
+         return OpenAILM(
+             model=args.model,
+             api_key=api_key,
+             temperature=temperature,
+             max_tokens=max_tokens,
+             max_retries=retries,
+-            reasoning_effort=getattr(args, "reasoning_effort", None),
++            reasoning_effort=reasoning_effort,
+             base_url=base_url,
++            top_p=top_p,
++            extra_body=extra_body or None,
+         )
+ 
+     if provider == "anthropic":
+diff --git a/halluworld/lm/openai_lm.py b/halluworld/lm/openai_lm.py
+index 191ac1c..d25298c 100644
+--- a/halluworld/lm/openai_lm.py
++++ b/halluworld/lm/openai_lm.py
+@@ -70,6 +70,8 @@ class OpenAILM(LM):
+         max_retries: int = 3,
+         reasoning_effort: str | None = None,
+         base_url: str | None = None,
++        top_p: float | None = None,
++        extra_body: dict | None = None,
+     ):
+         """Initialize OpenAI LM.
+ 
+@@ -96,6 +98,10 @@ class OpenAILM(LM):
+         self.model = model
+         self.max_retries = max_retries
+         self.reasoning_effort = reasoning_effort
++        # Nucleus sampling. None leaves it out of the request (provider default).
++        self.top_p = top_p
++        # Provider-specific request fields (OpenRouter's `reasoning`), sent as-is.
++        self.extra_body = extra_body
+         self._client = (
+             _OpenAIClient(api_key=api_key, base_url=base_url) if base_url
+             else _OpenAIClient(api_key=api_key)
+@@ -183,6 +189,10 @@ class OpenAILM(LM):
+                 # Only add temperature for non-reasoning models
+                 if self.temperature is not None:
+                     params["temperature"] = self.temperature
++                if self.top_p is not None and not self.is_reasoning_model:
++                    params["top_p"] = self.top_p
++                if self.extra_body:
++                    params["extra_body"] = self.extra_body
+ 
+                 try:
+                     completion = self._client.chat.completions.create(**params)
+@@ -211,6 +221,7 @@ class OpenAILM(LM):
+                     _max = max(_max, self.max_tokens)
+                     params.pop("max_tokens", None)
+                     params.pop("temperature", None)
++                    params.pop("top_p", None)
+                     params["max_completion_tokens"] = _max
+                     if self.reasoning_effort is not None:
+                         params["reasoning_effort"] = self.reasoning_effort
+@@ -242,12 +253,15 @@ class OpenAILM(LM):
+                     usage.prompt_tokens if usage else 0,
+                     usage.completion_tokens if usage else 0,
+                 )
++                served_by = getattr(completion, "provider", None) or (
++                    getattr(completion, "model_extra", None) or {}).get("provider")
+                 return LMResponse(
+                     stop_reason=stop_reason,
+                     text=text,
+                     model=self.model,
+                     prompt_tokens=usage.prompt_tokens if usage else 0,
+                     completion_tokens=usage.completion_tokens if usage else 0,
++                    served_by=served_by if isinstance(served_by, str) else None,
+                 )
+             except _RateLimitError:
+                 if attempt == self.max_retries - 1:
+diff --git a/halluworld/tracks/terminal/evaluation.py b/halluworld/tracks/terminal/evaluation.py
+index 0cd7f96..7b69369 100644
+--- a/halluworld/tracks/terminal/evaluation.py
++++ b/halluworld/tracks/terminal/evaluation.py
+@@ -41,6 +41,7 @@ PROVIDER_KEYS = {
+     "anthropic": "ANTHROPIC_API_KEY",
+     "baseten": "BASETEN_API_KEY",
+     "xai": "XAI_API_KEY",
++    "openrouter": "OPENROUTER_API_KEY",
+ }
+ 
+ 
+@@ -329,7 +330,8 @@ def evaluate_record(record: QuestionRecord, args, lm, trial: int) -> ProbeRecord
+                        % (reason, response.stop_reason or "unreported",
+                           response.completion_tokens),
+             extra={"answer_schema": record.answer_schema, "context_chars_omitted": omitted,
+-                   "stop_reason": response.stop_reason, "truncated": _hit_token_cap(response)},
++                   "stop_reason": response.stop_reason, "truncated": _hit_token_cap(response),
++                   "served_by": response.served_by},
+         )
+ 
+     grade = grade_answer(
+@@ -368,6 +370,7 @@ def evaluate_record(record: QuestionRecord, args, lm, trial: int) -> ProbeRecord
+             # Graded on whatever text arrived before the cap, e.g. "status=un".
+             "truncated": _hit_token_cap(response),
+             "attempts": response.attempts,
++            "served_by": response.served_by,
+             "grade": asdict(grade),
+         },
+     )
+@@ -406,6 +409,11 @@ def _write_outputs(records: list[ProbeRecord], selected: list[QuestionRecord], a
+         "limit": args.limit,
+         "max_tokens": args.max_tokens,
+         "max_context_chars": args.max_context_chars,
++        # Sampling settings change the results, so the manifest must say which ran.
++        "temperature": getattr(args, "temperature", None),
++        "top_p": getattr(args, "top_p", None),
++        "reasoning_effort": getattr(args, "reasoning_effort", None),
++        "openrouter_provider": getattr(args, "openrouter_provider", None),
+         "dry_run": args.dry_run,
+     }
+     reported = sorted({record.model for record in records if record.model})
+diff --git a/tests/test_eval_cli.py b/tests/test_eval_cli.py
+index 74d835a..2c25105 100644
+--- a/tests/test_eval_cli.py
++++ b/tests/test_eval_cli.py
+@@ -562,7 +562,8 @@ def test_grid_grading_by_schema(expected, answer, schema, want):
+ def _endpoint(provider, monkeypatch, api_base=None):
+     from halluworld.lm.factory import make_lm
+ 
+-    for key in ("OPENAI_API_KEY", "ANTHROPIC_API_KEY", "BASETEN_API_KEY", "XAI_API_KEY"):
++    for key in ("OPENAI_API_KEY", "ANTHROPIC_API_KEY", "BASETEN_API_KEY", "XAI_API_KEY",
++                "OPENROUTER_API_KEY"):
+         monkeypatch.setenv(key, "test")
+     monkeypatch.delenv("BASETEN_BASE_URL", raising=False)
+     lm = make_lm(Namespace(provider=provider, model="m", max_tokens=64,
+@@ -580,6 +581,7 @@ def test_each_provider_reaches_its_own_endpoint(monkeypatch):
+     """
+     assert "openai.com" in _endpoint("openai", monkeypatch)
+     assert "api.x.ai" in _endpoint("xai", monkeypatch)
++    assert "openrouter.ai" in _endpoint("openrouter", monkeypatch)
+     assert "baseten.co" in _endpoint("baseten", monkeypatch)
+     # An explicit override still wins, for the provider that asked for it.
+     assert _endpoint("baseten", monkeypatch, "https://custom/v1") == "https://custom/v1"
+@@ -750,3 +752,105 @@ def test_chess_replay_reads_the_requested_fen_condition(bank_dir, tmp_path, monk
+     monkeypatch.setenv("HALLUWORLD_QUESTIONS_DIR", str(tmp_path))
+     assert len(replay.load_chess_bank("vtest", "off")) == 350
+     assert len(replay.load_chess_bank("vtest", "transpose")) == 3
++
++
++def _captured_request(monkeypatch, **cli):
++    """Build an LM from CLI-style args and return the params of one request."""
++    from types import SimpleNamespace as NS
++    from halluworld.lm.factory import make_lm
++
++    monkeypatch.setenv("OPENROUTER_API_KEY", "test")
++    lm = make_lm(Namespace(provider="openrouter", model="m", max_tokens=64, retries=1,
++                           api_base=None, **cli))
++    seen = {}
++
++    def create(**params):
++        seen.update(params)
++        return NS(choices=[NS(message=NS(content="status=unknown", refusal=None),
++                              finish_reason="stop")],
++                  usage=NS(prompt_tokens=1, completion_tokens=1))
++
++    lm._client = NS(chat=NS(completions=NS(create=create)))
++    lm.query(system="s", user="u")
++    return seen
++
++
++def test_top_p_and_temperature_reach_the_request(monkeypatch):
++    """A model's recommended sampling settings must actually be sent."""
++    params = _captured_request(monkeypatch, temperature=1.0, top_p=0.95)
++    assert params["temperature"] == 1.0
++    assert params["top_p"] == 0.95
++
++
++def test_top_p_is_omitted_when_unset(monkeypatch):
++    """Unset means the provider default, not a value we picked."""
++    assert "top_p" not in _captured_request(monkeypatch, temperature=0.0)
++
++
++def test_openrouter_sends_reasoning_effort_for_any_model(monkeypatch):
++    """OpenRouter reasoning models (Beam, Ripple) are not named like gpt-5/o3,
++    so effort must not depend on the OpenAI name check."""
++    params = _captured_request(monkeypatch, temperature=0.7, top_p=0.99,
++                               reasoning_effort="max")
++    assert params["extra_body"] == {"reasoning": {"effort": "max"}}
++    assert "reasoning_effort" not in params
++    assert params["temperature"] == 0.7 and params["top_p"] == 0.99
++
++
++def test_reasoning_effort_is_omitted_when_unset(monkeypatch):
++    assert "extra_body" not in _captured_request(monkeypatch, temperature=1.0)
++
++
++def test_max_reasoning_effort_is_refused_outside_openrouter(monkeypatch):
++    from halluworld.lm.factory import LMConfigError, make_lm
++
++    monkeypatch.setenv("OPENAI_API_KEY", "test")
++    with pytest.raises(LMConfigError, match="max"):
++        make_lm(Namespace(provider="openai", model="o3", max_tokens=64, retries=1,
++                          temperature=0.0, reasoning_effort="max", api_base=None))
++
++
++def test_openrouter_provider_pin_reaches_the_request(monkeypatch):
++    params = _captured_request(monkeypatch, temperature=0.6, reasoning_effort="high",
++                               openrouter_provider=["together"])
++    assert params["extra_body"] == {
++        "reasoning": {"effort": "high"},
++        "provider": {"order": ["together"], "allow_fallbacks": False},
++    }
++
++
++def test_openrouter_provider_pin_is_refused_elsewhere(monkeypatch):
++    from halluworld.lm.factory import LMConfigError, make_lm
++
++    monkeypatch.setenv("OPENAI_API_KEY", "test")
++    with pytest.raises(LMConfigError, match="openrouter-provider"):
++        make_lm(Namespace(provider="openai", model="m", max_tokens=64, retries=1,
++                          temperature=0.0, openrouter_provider=["together"], api_base=None))
++
++
++def test_serving_provider_is_recorded(monkeypatch):
++    """OpenRouter names the host that answered; the response must keep it."""
++    from types import SimpleNamespace as NS
++    from halluworld.lm.factory import make_lm
++
++    monkeypatch.setenv("OPENROUTER_API_KEY", "test")
++    lm = make_lm(Namespace(provider="openrouter", model="m", max_tokens=64, retries=1,
++                           api_base=None, temperature=0.6))
++
++    def create(**params):
++        return NS(choices=[NS(message=NS(content="status=unknown", refusal=None),
++                              finish_reason="stop")],
++                  usage=NS(prompt_tokens=1, completion_tokens=1), provider="DeepInfra")
++
++    lm._client = NS(chat=NS(completions=NS(create=create)))
++    assert lm.query(system="s", user="u").served_by == "DeepInfra"
++
++
++def test_top_p_is_refused_for_providers_that_ignore_it(monkeypatch):
++    """Silently dropping --top-p would record a setting that never ran."""
++    from halluworld.lm.factory import LMConfigError, make_lm
++
++    monkeypatch.setenv("ANTHROPIC_API_KEY", "test")
++    with pytest.raises(LMConfigError, match="top-p"):
++        make_lm(Namespace(provider="anthropic", model="m", max_tokens=64, retries=1,
++                          temperature=1.0, top_p=0.9))
+-- 
+2.52.0
+

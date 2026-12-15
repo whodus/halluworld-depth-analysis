@@ -4,8 +4,8 @@
     python3 analyze_padded.py results/padded --json out.json
 
 Run folders are named <model>_<length> (length: base, 100k, 160k, 240k).
-A folder <model>_<length>_retry holds reruns of probes that failed with an
-API error in the main folder; its rows replace only those api_error rows, so
+Folders <model>_<length>_retry, _retry2, ... hold reruns of probes that failed
+with an API error; their rows replace only rows still marked api_error, so
 truncated answers are never re-rolled.
 
 Why not just accuracy: 78 of the 104 uncertainty probes have an unknowable gold

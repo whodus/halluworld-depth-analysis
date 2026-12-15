@@ -113,11 +113,11 @@ abstain classifier agrees with the grader on all 1,567 answered rows.
 
 ## Reproduce
 
-Harness changes, on the HalluWorld branch `ripple-openrouter`, based on v0.1.0 plus the earlier
-truncation-flag fix: an `openrouter` provider; `--top-p`; `--reasoning-effort` sent to OpenRouter as
-`reasoning.effort` (including `max`); `--openrouter-provider` pinning with fallbacks off; and
-`served_by` plus the sampling settings recorded in results and manifests. The suite passes
-(180 passed, 8 skipped), including tests for each of these.
+The harness changes this study needs are in [`patches/`](patches/), applied on top of HalluWorld v0.1.0
+(setup in the [README](README.md#setup)). They add an `openrouter` provider; `--top-p`;
+`--reasoning-effort` sent to OpenRouter as `reasoning.effort` (including `max`); `--openrouter-provider`
+host pinning with fallbacks off; and a record of the serving host (`served_by`) plus the sampling settings
+in results and manifests. HalluWorld's test suite passes with them applied (180 passed, 8 skipped).
 
 ```bash
 python3 build_padded_probes.py                                   # writes padded/*.jsonl.gz + manifest

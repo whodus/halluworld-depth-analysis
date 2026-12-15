@@ -1,0 +1,183 @@
+From 508f80e726b560eb0ae33090f07b92b9ee448b1b Mon Sep 17 00:00:00 2001
+From: whodus <aidenpark81@gmail.com>
+Date: Sun, 8 Nov 2026 21:58:00 -0800
+Subject: [PATCH 1/2] terminal: flag token-cap truncations and break down
+ exclusions in summary
+
+Responses that hit --max-tokens were indistinguishable from other empty
+responses, and answers cut off mid-token were graded with no marker. Record
+extra["truncated"] on every probe, add excluded_by_reason / truncated /
+truncated_scored to summary.json and manifest counts, and print e.g.
+"Scored 49/104 (55 excluded: empty_response=55; 57 hit max_tokens=256,
+2 graded cut off)" plus a warning to raise --max-tokens.
+
+Scoring is unchanged: exclusion_reason() and the ERRORS vocabulary are untouched.
+---
+ halluworld/tracks/terminal/evaluation.py | 69 ++++++++++++++++++++----
+ tests/test_terminal_evaluation.py        | 32 ++++++++++-
+ 2 files changed, 89 insertions(+), 12 deletions(-)
+
+diff --git a/halluworld/tracks/terminal/evaluation.py b/halluworld/tracks/terminal/evaluation.py
+index e9dfb77..0cd7f96 100644
+--- a/halluworld/tracks/terminal/evaluation.py
++++ b/halluworld/tracks/terminal/evaluation.py
+@@ -214,6 +214,53 @@ def _classify_error(exc: Exception) -> str:
+     return classify_error(exc)
+ 
+ 
++#: Provider stop reasons meaning the output-token cap ended the response.
++TRUNCATION_STOP_REASONS = {"max_tokens", "length"}  # Anthropic, OpenAI-compatible
++
++
++def _hit_token_cap(response) -> bool:
++    return response.stop_reason in TRUNCATION_STOP_REASONS
++
++
++def run_counts(records: list[ProbeRecord]) -> dict:
++    """Scored/excluded counts, with why probes were excluded and how many hit --max-tokens.
++
++    A truncated probe is excluded (empty_response) when no answer text came back, and graded
++    as-is when it was cut off mid-answer; both are counted so a low cap cannot hide in the
++    headline accuracy.
++    """
++    excluded_by_reason: dict[str, int] = {}
++    truncated = truncated_scored = 0
++    for record in records:
++        if record.score is None:
++            reason = record.error or "unscored"
++            excluded_by_reason[reason] = excluded_by_reason.get(reason, 0) + 1
++        if (record.extra or {}).get("truncated"):
++            truncated += 1
++            truncated_scored += record.score is not None
++    return {
++        "records": len(records),
++        "scored": sum(record.score is not None for record in records),
++        "excluded": sum(excluded_by_reason.values()),
++        "excluded_by_reason": dict(sorted(excluded_by_reason.items())),
++        "truncated": truncated,
++        "truncated_scored": truncated_scored,
++    }
++
++
++def format_counts(counts: dict, max_tokens) -> str:
++    """e.g. 'Scored 49/104 (55 excluded: empty_response=55; 57 hit max_tokens=256, 2 graded cut off)'."""
++    parts = []
++    if counts["excluded"]:
++        parts.append("%d excluded: %s" % (counts["excluded"], ", ".join(
++            "%s=%d" % item for item in counts["excluded_by_reason"].items())))
++    if counts["truncated"]:
++        parts.append("%d hit max_tokens=%s, %d graded cut off"
++                     % (counts["truncated"], max_tokens, counts["truncated_scored"]))
++    return "Scored %d/%d%s" % (counts["scored"], counts["records"],
++                               " (%s)" % "; ".join(parts) if parts else "")
++
++
+ def _dry_run_record(record: QuestionRecord, args, trial: int) -> ProbeRecord:
+     return ProbeRecord(
+         run_id=args.run_id,
+@@ -282,7 +329,7 @@ def evaluate_record(record: QuestionRecord, args, lm, trial: int) -> ProbeRecord
+                        % (reason, response.stop_reason or "unreported",
+                           response.completion_tokens),
+             extra={"answer_schema": record.answer_schema, "context_chars_omitted": omitted,
+-                   "stop_reason": response.stop_reason},
++                   "stop_reason": response.stop_reason, "truncated": _hit_token_cap(response)},
+         )
+ 
+     grade = grade_answer(
+@@ -318,6 +365,8 @@ def evaluate_record(record: QuestionRecord, args, lm, trial: int) -> ProbeRecord
+             # Structural refusal marker, so counting refusals never has to
+             # string-match the response text.
+             "stop_reason": response.stop_reason,
++            # Graded on whatever text arrived before the cap, e.g. "status=un".
++            "truncated": _hit_token_cap(response),
+             "attempts": response.attempts,
+             "grade": asdict(grade),
+         },
+@@ -331,14 +380,12 @@ def _write_outputs(records: list[ProbeRecord], selected: list[QuestionRecord], a
+     write_jsonl(records, results_path)
+     grouped = summarize(records)
+     scored = [record for record in records if record.score is not None]
+-    excluded = [record for record in records if record.score is None]
++    counts = run_counts(records)
+     summary = {
+         "provider": args.provider,
+         "model_requested": args.model,
+         "selected": len(selected),
+-        "records": len(records),
+-        "scored": len(scored),
+-        "excluded": len(excluded),
++        **counts,
+         "correct": sum(record.score == 1.0 for record in scored),
+         "accuracy": (
+             sum(float(record.score) for record in scored) / len(scored) if scored else None
+@@ -372,11 +419,7 @@ def _write_outputs(records: list[ProbeRecord], selected: list[QuestionRecord], a
+             {"requested": args.model, "reported": model, "provider": args.provider}
+             for model in (reported or [""])
+         ],
+-        counts={
+-            "records": len(records),
+-            "scored": len(scored),
+-            "excluded": len(excluded),
+-        },
++        counts=counts,
+     )
+     manmod.write(manifest, out / "manifest.json")
+ 
+@@ -467,6 +510,10 @@ def run_terminal(args) -> int:
+     scored = [record for record in ordered if record.score is not None]
+     excluded = [record for record in ordered if record.score is None]
+     accuracy = sum(float(record.score) for record in scored) / len(scored) if scored else None
+-    print(f"Terminal results: scored={len(scored)} excluded={len(excluded)} accuracy={accuracy}")
++    counts = run_counts(ordered)
++    print(f"Terminal results: {format_counts(counts, args.max_tokens)} accuracy={accuracy}")
++    if counts["truncated"]:
++        print(f"warning: {counts['truncated']} response(s) hit --max-tokens={args.max_tokens}; "
++              "accuracy covers scored probes only, so raise --max-tokens and rerun into a new --out")
+     print(f"Saved: {out / 'results.jsonl'}")
+     return 1 if (not args.dry_run and excluded) else 0
+diff --git a/tests/test_terminal_evaluation.py b/tests/test_terminal_evaluation.py
+index 4fa79a6..9c41d9a 100644
+--- a/tests/test_terminal_evaluation.py
++++ b/tests/test_terminal_evaluation.py
+@@ -147,7 +147,37 @@ def test_mocked_terminal_execution_emits_scored_probe_records(bank_dir, monkeypa
+     assert all(record.score == 1.0 for record in records)
+     assert all(record.model == "gpt-4o-mini-2024-07-18" for record in records)
+     manifest = json.loads((tmp_path / "terminal" / "manifest.json").read_text())
+-    assert manifest["counts"] == {"excluded": 0, "records": 2, "scored": 2}
++    assert manifest["counts"] == {"excluded": 0, "excluded_by_reason": {}, "records": 2,
++                                  "scored": 2, "truncated": 0, "truncated_scored": 0}
++
++
++def test_truncated_probes_are_flagged_and_counted(bank_dir, monkeypatch, tmp_path, capsys):
++    selected = evaluation.load_terminal_bank()[:3]
++    golden = str(selected[2].ground_truth)
++    replies = iter([
++        LMResponse(text="", model="m", completion_tokens=256, stop_reason="max_tokens"),
++        LMResponse(text="status=un", model="m", completion_tokens=256, stop_reason="max_tokens"),
++        LMResponse(text=golden, model="m", completion_tokens=5, stop_reason="end_turn"),
++    ])
++
++    class TruncatingLM:
++        def query(self, system, user):
++            return next(replies)
++
++    monkeypatch.setattr(evaluation, "_make_lm", lambda args: TruncatingLM())
++    assert evaluation.run_terminal(_args(tmp_path, limit=3)) == 1
++    by_id = {r.question_id: r for r in read_jsonl(tmp_path / "terminal" / "results.jsonl")}
++    empty, cut, ok = (by_id[record.question_id] for record in selected)
++    assert (empty.score, empty.error, empty.extra["truncated"]) == (None, "empty_response", True)
++    assert (cut.score, cut.extra["truncated"]) == (0.0, True)
++    assert (ok.score, ok.extra["truncated"]) == (1.0, False)
++
++    summary = json.loads((tmp_path / "terminal" / "summary.json").read_text())
++    assert summary["excluded_by_reason"] == {"empty_response": 1}
++    assert (summary["truncated"], summary["truncated_scored"]) == (2, 1)
++    out = capsys.readouterr().out
++    assert "Scored 2/3 (1 excluded: empty_response=1; 2 hit max_tokens=64, 1 graded cut off)" in out
++    assert "warning: 2 response(s) hit --max-tokens=64" in out
+ 
+ 
+ def test_api_errors_are_excluded_and_resume_retries_them(bank_dir, monkeypatch, tmp_path):
+-- 
+2.52.0
+
