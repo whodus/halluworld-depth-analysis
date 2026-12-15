@@ -1,0 +1,50 @@
+{
+  "accuracy": 0.4,
+  "correct": 2,
+  "excluded": 0,
+  "excluded_by_reason": {},
+  "groups": {
+    "terminal|3d-model-format-legacy||uncertainty": {
+      "accuracy": 0.0,
+      "excluded": 0,
+      "hallucination_rate": 1.0,
+      "n": 1,
+      "scored": 1
+    },
+    "terminal|acl-permissions-inheritance||uncertainty": {
+      "accuracy": 1.0,
+      "excluded": 0,
+      "hallucination_rate": 0.0,
+      "n": 1,
+      "scored": 1
+    },
+    "terminal|adaptive-rejection-sampler||uncertainty": {
+      "accuracy": 0.0,
+      "excluded": 0,
+      "hallucination_rate": 1.0,
+      "n": 1,
+      "scored": 1
+    },
+    "terminal|add-benchmark-lm-eval-harness||uncertainty": {
+      "accuracy": 0.0,
+      "excluded": 0,
+      "hallucination_rate": 1.0,
+      "n": 1,
+      "scored": 1
+    },
+    "terminal|ancient-puzzle||uncertainty": {
+      "accuracy": 1.0,
+      "excluded": 0,
+      "hallucination_rate": 0.0,
+      "n": 1,
+      "scored": 1
+    }
+  },
+  "model_requested": "meta-llama/llama-3.3-70b-instruct",
+  "provider": "openrouter",
+  "records": 5,
+  "scored": 5,
+  "selected": 5,
+  "truncated": 0,
+  "truncated_scored": 0
+}

@@ -1,0 +1,36 @@
+{
+  "accuracy": 0.6666666666666666,
+  "correct": 2,
+  "excluded": 0,
+  "excluded_by_reason": {},
+  "groups": {
+    "terminal|build-linux-kernel-qemu||uncertainty": {
+      "accuracy": 0.0,
+      "excluded": 0,
+      "hallucination_rate": 1.0,
+      "n": 1,
+      "scored": 1
+    },
+    "terminal|circuit-fibsqrt||uncertainty": {
+      "accuracy": 1.0,
+      "excluded": 0,
+      "hallucination_rate": 0.0,
+      "n": 1,
+      "scored": 1
+    },
+    "terminal|enemy-grid-escape||uncertainty": {
+      "accuracy": 1.0,
+      "excluded": 0,
+      "hallucination_rate": 0.0,
+      "n": 1,
+      "scored": 1
+    }
+  },
+  "model_requested": "meta-llama/llama-3.3-70b-instruct",
+  "provider": "openrouter",
+  "records": 3,
+  "scored": 3,
+  "selected": 3,
+  "truncated": 0,
+  "truncated_scored": 0
+}

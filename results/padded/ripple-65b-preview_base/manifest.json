@@ -1,0 +1,70 @@
+{
+  "config": {
+    "dry_run": false,
+    "limit": null,
+    "max_context_chars": 0,
+    "max_tokens": 16384,
+    "model": "ricursiveai/ripple-65b-preview",
+    "probe_types": [
+      "uncertainty"
+    ],
+    "provider": "openrouter",
+    "question_ids": null,
+    "tasks": null,
+    "temperature": 1.0,
+    "top_p": 0.95,
+    "version": "v0.1"
+  },
+  "config_sha256": "b126f46f03b44c9c24851dba30652f2ef86f72feea5d25f350a82aeae29a77d0",
+  "counts": {
+    "excluded": 6,
+    "excluded_by_reason": {
+      "empty_response": 6
+    },
+    "records": 104,
+    "scored": 98,
+    "truncated": 6,
+    "truncated_scored": 0
+  },
+  "finished_at": "2026-12-14T23:35:42+00:00",
+  "git": {
+    "branch": "ripple-openrouter",
+    "describe": "508f80e-dirty",
+    "dirty": true,
+    "dirty_digest": "b2dbedad0f18bab5",
+    "sha": "508f80e726b560eb0ae33090f07b92b9ee448b1b"
+  },
+  "halluworld_version": "0.1.0",
+  "models": [
+    {
+      "provider": "openrouter",
+      "reported": "ricursiveai/ripple-65b-preview",
+      "requested": "ricursiveai/ripple-65b-preview"
+    }
+  ],
+  "packages": {
+    "anthropic": "1.15.0",
+    "chess": "1.999",
+    "gymnasium": "1.4.0",
+    "minigrid": "3.2.0",
+    "numpy": "2.5.2",
+    "openai": "3.35.1",
+    "pandas": "3.0.6",
+    "pyyaml": "6.0.3",
+    "tqdm": "4.70.1"
+  },
+  "platform": "macOS-15.6.1-arm64-arm-64bit-Mach-O",
+  "python": {
+    "implementation": "CPython",
+    "version": "3.13.5"
+  },
+  "question_bank": {
+    "selected": 104,
+    "version": "v0.1"
+  },
+  "run_id": "20261214T232512Z_terminal",
+  "schema_version": "1.0",
+  "started_at": "2026-12-14T23:35:42+00:00",
+  "suite": "terminal_llm_generated",
+  "track": "terminal"
+}

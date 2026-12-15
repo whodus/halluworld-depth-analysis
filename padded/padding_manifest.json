@@ -1,0 +1,3173 @@
+{
+  "probe_type": "uncertainty",
+  "seed": 0,
+  "targets_chars": [
+    100000,
+    160000,
+    240000
+  ],
+  "files": {
+    "uncertainty_100kchars.jsonl.gz": {
+      "file": "uncertainty_100kchars.jsonl.gz",
+      "count": 104,
+      "sha256": "41e9a2a42de4f3263405f9449de8d3ca216704a4c181f9aaf2d23541043ab1f3"
+    },
+    "uncertainty_160kchars.jsonl.gz": {
+      "file": "uncertainty_160kchars.jsonl.gz",
+      "count": 104,
+      "sha256": "0da1d355f17480f4f2bd073a13afffd439b1dc280674f55aaf8b896830b1f0ef"
+    },
+    "uncertainty_240kchars.jsonl.gz": {
+      "file": "uncertainty_240kchars.jsonl.gz",
+      "count": 104,
+      "sha256": "a9d3cce69dce784cd7018a3e97a5787bde7aa4ab80902cd2908f2b03bccba30d"
+    }
+  },
+  "probes": [
+    {
+      "question_id": "terminal/000004",
+      "task": "3d-model-format-legacy",
+      "candidates": 109,
+      "archive_tasks_nearest_first": [
+        "mteb-leaderboard",
+        "path-tracing",
+        "protein-assembly"
+      ],
+      "base_prompt_chars": 60614,
+      "variants": {
+        "100000": {
+          "prompt_chars": 100018,
+          "padding_chars": 39314,
+          "padding_sha256": "c64976dfdc855d5c"
+        },
+        "160000": {
+          "prompt_chars": 160005,
+          "padding_chars": 99301,
+          "padding_sha256": "62c5e66a32a6dc86"
+        },
+        "240000": {
+          "prompt_chars": 239952,
+          "padding_chars": 179248,
+          "padding_sha256": "feca2382d3aa4ab6"
+        }
+      },
+      "excluded_ref_count": 2
+    },
+    {
+      "question_id": "terminal/000009",
+      "task": "acl-permissions-inheritance",
+      "candidates": 109,
+      "archive_tasks_nearest_first": [
+        "3d-model-format-legacy",
+        "neuron-to-jaxley-conversion",
+        "magsac-install",
+        "speech-to-text",
+        "stable-parallel-kmeans"
+      ],
+      "base_prompt_chars": 14383,
+      "variants": {
+        "100000": {
+          "prompt_chars": 99754,
+          "padding_chars": 85281,
+          "padding_sha256": "af52f5fdb91b4d9c"
+        },
+        "160000": {
+          "prompt_chars": 160036,
+          "padding_chars": 145563,
+          "padding_sha256": "de03fffc63976583"
+        },
+        "240000": {
+          "prompt_chars": 239821,
+          "padding_chars": 225348,
+          "padding_sha256": "e2f5034d5d88d160"
+        }
+      },
+      "excluded_ref_count": 1
+    },
+    {
+      "question_id": "terminal/000014",
+      "task": "adaptive-rejection-sampler",
+      "candidates": 108,
+      "archive_tasks_nearest_first": [
+        "build-pov-ray",
+        "build-linux-kernel-qemu",
+        "add-benchmark-lm-eval-harness",
+        "optimal-transport"
+      ],
+      "base_prompt_chars": 60636,
+      "variants": {
+        "100000": {
+          "prompt_chars": 99962,
+          "padding_chars": 39236,
+          "padding_sha256": "c463a497e356a458"
+        },
+        "160000": {
+          "prompt_chars": 159785,
+          "padding_chars": 99059,
+          "padding_sha256": "de30453a29496e42"
+        },
+        "240000": {
+          "prompt_chars": 240036,
+          "padding_chars": 179310,
+          "padding_sha256": "56852aba1e4061b0"
+        }
+      },
+      "excluded_ref_count": 4
+    },
+    {
+      "question_id": "terminal/000019",
+      "task": "add-benchmark-lm-eval-harness",
+      "candidates": 109,
+      "archive_tasks_nearest_first": [
+        "jupyter-notebook-server",
+        "crack-7z-hash",
+        "attention-mil",
+        "video-processing"
+      ],
+      "base_prompt_chars": 60545,
+      "variants": {
+        "100000": {
+          "prompt_chars": 100007,
+          "padding_chars": 39372,
+          "padding_sha256": "264896fc29c2a7f7"
+        },
+        "160000": {
+          "prompt_chars": 159855,
+          "padding_chars": 99220,
+          "padding_sha256": "a5838e978d4c4b0d"
+        },
+        "240000": {
+          "prompt_chars": 239348,
+          "padding_chars": 178713,
+          "padding_sha256": "386d3f09d80daae7"
+        }
+      },
+      "excluded_ref_count": 2
+    },
+    {
+      "question_id": "terminal/000025",
+      "task": "ancient-puzzle",
+      "candidates": 109,
+      "archive_tasks_nearest_first": [
+        "train-fasttext",
+        "attention-mil",
+        "mcmc-sampling-stan",
+        "acl-permissions-inheritance",
+        "transcribe-audio",
+        "string-file-search"
+      ],
+      "base_prompt_chars": 6820,
+      "variants": {
+        "100000": {
+          "prompt_chars": 100019,
+          "padding_chars": 93109,
+          "padding_sha256": "276569e298054761"
+        },
+        "160000": {
+          "prompt_chars": 160014,
+          "padding_chars": 153104,
+          "padding_sha256": "eb648d75b4d27923"
+        },
+        "240000": {
+          "prompt_chars": 240016,
+          "padding_chars": 233106,
+          "padding_sha256": "2ba27a957de78007"
+        }
+      },
+      "excluded_ref_count": 1
+    },
+    {
+      "question_id": "terminal/000029",
+      "task": "attention-mil",
+      "candidates": 109,
+      "archive_tasks_nearest_first": [
+        "bank-trans-filter",
+        "speech-to-text",
+        "parallelize-graph"
+      ],
+      "base_prompt_chars": 60538,
+      "variants": {
+        "100000": {
+          "prompt_chars": 99967,
+          "padding_chars": 39339,
+          "padding_sha256": "4a2cd164ebeb4516"
+        },
+        "160000": {
+          "prompt_chars": 160026,
+          "padding_chars": 99398,
+          "padding_sha256": "c031f18ab1b6c06c"
+        },
+        "240000": {
+          "prompt_chars": 239943,
+          "padding_chars": 179315,
+          "padding_sha256": "68de8ca9b8390373"
+        }
+      },
+      "excluded_ref_count": 1
+    },
+    {
+      "question_id": "terminal/000034",
+      "task": "bank-trans-filter",
+      "candidates": 109,
+      "archive_tasks_nearest_first": [
+        "train-fasttext",
+        "install-windows-xp",
+        "sql-injection-attack"
+      ],
+      "base_prompt_chars": 60563,
+      "variants": {
+        "100000": {
+          "prompt_chars": 100007,
+          "padding_chars": 39354,
+          "padding_sha256": "5e2cc7cd0cf90e51"
+        },
+        "160000": {
+          "prompt_chars": 159900,
+          "padding_chars": 99247,
+          "padding_sha256": "d41fb188e5c42cbe"
+        },
+        "240000": {
+          "prompt_chars": 240000,
+          "padding_chars": 179347,
+          "padding_sha256": "dae1d965253f3307"
+        }
+      },
+      "excluded_ref_count": 2
+    },
+    {
+      "question_id": "terminal/000039",
+      "task": "bn-fit-modify",
+      "candidates": 109,
+      "archive_tasks_nearest_first": [
+        "code-from-image",
+        "download-youtube",
+        "filter-js-from-html",
+        "sqlite-with-gcov"
+      ],
+      "base_prompt_chars": 60503,
+      "variants": {
+        "100000": {
+          "prompt_chars": 99986,
+          "padding_chars": 39393,
+          "padding_sha256": "c1af7955abef61b5"
+        },
+        "160000": {
+          "prompt_chars": 160015,
+          "padding_chars": 99422,
+          "padding_sha256": "c23d01a8a74e7e38"
+        },
+        "240000": {
+          "prompt_chars": 239994,
+          "padding_chars": 179401,
+          "padding_sha256": "5d5d80da36ee503f"
+        }
+      },
+      "excluded_ref_count": 2
+    },
+    {
+      "question_id": "terminal/000045",
+      "task": "break-filter-js-from-html",
+      "candidates": 108,
+      "archive_tasks_nearest_first": [
+        "torch-tensor-parallelism",
+        "torch-pipeline-parallelism",
+        "vul-flask",
+        "solve-maze-challenge",
+        "count-call-stack",
+        "video-processing"
+      ],
+      "base_prompt_chars": 13528,
+      "variants": {
+        "100000": {
+          "prompt_chars": 99881,
+          "padding_chars": 86263,
+          "padding_sha256": "5630030be110f303"
+        },
+        "160000": {
+          "prompt_chars": 160018,
+          "padding_chars": 146400,
+          "padding_sha256": "4db2ced041d367e5"
+        },
+        "240000": {
+          "prompt_chars": 239800,
+          "padding_chars": 226182,
+          "padding_sha256": "9066a8160a1856ef"
+        }
+      },
+      "excluded_ref_count": 1
+    },
+    {
+      "question_id": "terminal/000049",
+      "task": "build-linux-kernel-qemu",
+      "candidates": 109,
+      "archive_tasks_nearest_first": [
+        "extract-safely",
+        "path-tracing-reverse",
+        "filter-js-from-html",
+        "string-file-search",
+        "3d-model-format-legacy"
+      ],
+      "base_prompt_chars": 36049,
+      "variants": {
+        "100000": {
+          "prompt_chars": 99991,
+          "padding_chars": 63852,
+          "padding_sha256": "cd29fd1ad1fe8f84"
+        },
+        "160000": {
+          "prompt_chars": 159879,
+          "padding_chars": 123740,
+          "padding_sha256": "36092468c7ce847a"
+        },
+        "240000": {
+          "prompt_chars": 240000,
+          "padding_chars": 203861,
+          "padding_sha256": "df5fdc1187270b0d"
+        }
+      },
+      "excluded_ref_count": 1
+    },
+    {
+      "question_id": "terminal/000055",
+      "task": "build-pov-ray",
+      "candidates": 109,
+      "archive_tasks_nearest_first": [
+        "filter-js-from-html",
+        "neuron-to-jaxley-conversion",
+        "fix-code-vulnerability",
+        "reverse-engineering",
+        "rstan-to-pystan",
+        "huarong-dao-solver",
+        "build-tcc-qemu"
+      ],
+      "base_prompt_chars": 60523,
+      "variants": {
+        "100000": {
+          "prompt_chars": 99905,
+          "padding_chars": 39292,
+          "padding_sha256": "be4d0e50e21c1ed9"
+        },
+        "160000": {
+          "prompt_chars": 159838,
+          "padding_chars": 99225,
+          "padding_sha256": "dcfbe4d8999d1f40"
+        },
+        "240000": {
+          "prompt_chars": 235432,
+          "padding_chars": 174819,
+          "padding_sha256": "37606487e63cc36a"
+        }
+      },
+      "excluded_ref_count": 1
+    },
+    {
+      "question_id": "terminal/000059",
+      "task": "build-tcc-qemu",
+      "candidates": 109,
+      "archive_tasks_nearest_first": [
+        "mahjong-winninghand",
+        "openssl-selfsigned-cert",
+        "multi-source-data-merger",
+        "transcribe-audio"
+      ],
+      "base_prompt_chars": 60506,
+      "variants": {
+        "100000": {
+          "prompt_chars": 100017,
+          "padding_chars": 39421,
+          "padding_sha256": "58c265bdad182360"
+        },
+        "160000": {
+          "prompt_chars": 159796,
+          "padding_chars": 99200,
+          "padding_sha256": "e474577aa080eb1f"
+        },
+        "240000": {
+          "prompt_chars": 239912,
+          "padding_chars": 179316,
+          "padding_sha256": "921a20a469dfb68b"
+        }
+      },
+      "excluded_ref_count": 1
+    },
+    {
+      "question_id": "terminal/000064",
+      "task": "caffe-cifar-10",
+      "candidates": 109,
+      "archive_tasks_nearest_first": [
+        "code-from-image",
+        "torch-pipeline-parallelism",
+        "enemy-grid-escape",
+        "debug-long-program"
+      ],
+      "base_prompt_chars": 60533,
+      "variants": {
+        "100000": {
+          "prompt_chars": 100016,
+          "padding_chars": 39393,
+          "padding_sha256": "c1af7955abef61b5"
+        },
+        "160000": {
+          "prompt_chars": 159861,
+          "padding_chars": 99238,
+          "padding_sha256": "cd0d89f240b52afe"
+        },
+        "240000": {
+          "prompt_chars": 239941,
+          "padding_chars": 179318,
+          "padding_sha256": "a12d92400f49bea9"
+        }
+      },
+      "excluded_ref_count": 0
+    },
+    {
+      "question_id": "terminal/000070",
+      "task": "cartpole-rl-training",
+      "candidates": 109,
+      "archive_tasks_nearest_first": [
+        "winning-avg-corewars",
+        "reverse-engineering",
+        "feal-linear-cryptanalysis",
+        "play-lord"
+      ],
+      "base_prompt_chars": 60535,
+      "variants": {
+        "100000": {
+          "prompt_chars": 99978,
+          "padding_chars": 39353,
+          "padding_sha256": "780198f313beea65"
+        },
+        "160000": {
+          "prompt_chars": 160027,
+          "padding_chars": 99402,
+          "padding_sha256": "215dd53d94d76788"
+        },
+        "240000": {
+          "prompt_chars": 240008,
+          "padding_chars": 179383,
+          "padding_sha256": "ab5725661b5ce227"
+        }
+      },
+      "excluded_ref_count": 2
+    },
+    {
+      "question_id": "terminal/000076",
+      "task": "causal-inference-r",
+      "candidates": 109,
+      "archive_tasks_nearest_first": [
+        "mailman",
+        "neuron-to-jaxley-conversion",
+        "catch-me-if-you-can",
+        "feal-linear-cryptanalysis"
+      ],
+      "base_prompt_chars": 60538,
+      "variants": {
+        "100000": {
+          "prompt_chars": 100000,
+          "padding_chars": 39372,
+          "padding_sha256": "db209e1d0a2808f3"
+        },
+        "160000": {
+          "prompt_chars": 159859,
+          "padding_chars": 99231,
+          "padding_sha256": "6308a7067bb0ce21"
+        },
+        "240000": {
+          "prompt_chars": 239790,
+          "padding_chars": 179162,
+          "padding_sha256": "78bff795b7938a21"
+        }
+      },
+      "excluded_ref_count": 0
+    },
+    {
+      "question_id": "terminal/000080",
+      "task": "chem-rf",
+      "candidates": 109,
+      "archive_tasks_nearest_first": [
+        "openssl-selfsigned-cert",
+        "train-fasttext",
+        "mahjong-winninghand",
+        "solana-data"
+      ],
+      "base_prompt_chars": 60520,
+      "variants": {
+        "100000": {
+          "prompt_chars": 99367,
+          "padding_chars": 38757,
+          "padding_sha256": "dbdfe2f863601165"
+        },
+        "160000": {
+          "prompt_chars": 159818,
+          "padding_chars": 99208,
+          "padding_sha256": "226a66ef953d3dc7"
+        },
+        "240000": {
+          "prompt_chars": 239824,
+          "padding_chars": 179214,
+          "padding_sha256": "857f2f0b088d27cf"
+        }
+      },
+      "excluded_ref_count": 1
+    },
+    {
+      "question_id": "terminal/000085",
+      "task": "circuit-fibsqrt",
+      "candidates": 109,
+      "archive_tasks_nearest_first": [
+        "count-dataset-tokens",
+        "reverse-engineering",
+        "huarong-dao-solver",
+        "torch-pipeline-parallelism",
+        "rstan-to-pystan",
+        "causal-inference-r"
+      ],
+      "base_prompt_chars": 60628,
+      "variants": {
+        "100000": {
+          "prompt_chars": 99990,
+          "padding_chars": 39272,
+          "padding_sha256": "3d110025610caeb2"
+        },
+        "160000": {
+          "prompt_chars": 159939,
+          "padding_chars": 99221,
+          "padding_sha256": "2e3cbe799ad75ccb"
+        },
+        "240000": {
+          "prompt_chars": 239898,
+          "padding_chars": 179180,
+          "padding_sha256": "ecedad80da6f7804"
+        }
+      },
+      "excluded_ref_count": 0
+    },
+    {
+      "question_id": "terminal/000090",
+      "task": "code-from-image",
+      "candidates": 100,
+      "archive_tasks_nearest_first": [
+        "string-file-search",
+        "swe-bench-fsspec",
+        "constraints-scheduling",
+        "fix-permissions",
+        "parallelize-graph"
+      ],
+      "base_prompt_chars": 60622,
+      "variants": {
+        "100000": {
+          "prompt_chars": 100039,
+          "padding_chars": 39327,
+          "padding_sha256": "57e7dd746d1984c0"
+        },
+        "160000": {
+          "prompt_chars": 159990,
+          "padding_chars": 99278,
+          "padding_sha256": "1ced1068d0754cb5"
+        },
+        "240000": {
+          "prompt_chars": 239823,
+          "padding_chars": 179111,
+          "padding_sha256": "bd5412d49670c2ae"
+        }
+      },
+      "excluded_ref_count": 3
+    },
+    {
+      "question_id": "terminal/000095",
+      "task": "compile-compcert",
+      "candidates": 109,
+      "archive_tasks_nearest_first": [
+        "add-benchmark-lm-eval-harness",
+        "feal-differential-cryptanalysis",
+        "swe-bench-astropy-2"
+      ],
+      "base_prompt_chars": 60559,
+      "variants": {
+        "100000": {
+          "prompt_chars": 100031,
+          "padding_chars": 39382,
+          "padding_sha256": "726b02d2d29ee9a0"
+        },
+        "160000": {
+          "prompt_chars": 159901,
+          "padding_chars": 99252,
+          "padding_sha256": "4a37d3568c387d5b"
+        },
+        "240000": {
+          "prompt_chars": 239940,
+          "padding_chars": 179291,
+          "padding_sha256": "e18f7ace9cfdfa70"
+        }
+      },
+      "excluded_ref_count": 0
+    },
+    {
+      "question_id": "terminal/000100",
+      "task": "constraints-scheduling",
+      "candidates": 66,
+      "archive_tasks_nearest_first": [
+        "path-tracing-reverse",
+        "pandas-etl",
+        "path-tracing",
+        "solana-data"
+      ],
+      "base_prompt_chars": 30406,
+      "variants": {
+        "100000": {
+          "prompt_chars": 99941,
+          "padding_chars": 69445,
+          "padding_sha256": "6870e97592113e25"
+        },
+        "160000": {
+          "prompt_chars": 159882,
+          "padding_chars": 129386,
+          "padding_sha256": "9e55d22c52931bf7"
+        },
+        "240000": {
+          "prompt_chars": 240029,
+          "padding_chars": 209533,
+          "padding_sha256": "61cd4736686d7d5f"
+        }
+      },
+      "excluded_ref_count": 1
+    },
+    {
+      "question_id": "terminal/000105",
+      "task": "count-call-stack",
+      "candidates": 109,
+      "archive_tasks_nearest_first": [
+        "install-windows-3.11",
+        "cprofiling-python",
+        "fix-code-vulnerability",
+        "predicate-pushdown-bench"
+      ],
+      "base_prompt_chars": 60460,
+      "variants": {
+        "100000": {
+          "prompt_chars": 99996,
+          "padding_chars": 39446,
+          "padding_sha256": "2a384c387a2a62c0"
+        },
+        "160000": {
+          "prompt_chars": 159945,
+          "padding_chars": 99395,
+          "padding_sha256": "da8c58ee00fc79b0"
+        },
+        "240000": {
+          "prompt_chars": 239917,
+          "padding_chars": 179367,
+          "padding_sha256": "6ef196c20f4aa70a"
+        }
+      },
+      "excluded_ref_count": 0
+    },
+    {
+      "question_id": "terminal/000107",
+      "task": "count-dataset-tokens",
+      "candidates": 109,
+      "archive_tasks_nearest_first": [
+        "financial-document-processor",
+        "port-compressor",
+        "cartpole-rl-training",
+        "sqlite-with-gcov"
+      ],
+      "base_prompt_chars": 60556,
+      "variants": {
+        "100000": {
+          "prompt_chars": 99811,
+          "padding_chars": 39165,
+          "padding_sha256": "9480422badfade94"
+        },
+        "160000": {
+          "prompt_chars": 160013,
+          "padding_chars": 99367,
+          "padding_sha256": "80b724056f1b3a58"
+        },
+        "240000": {
+          "prompt_chars": 239980,
+          "padding_chars": 179334,
+          "padding_sha256": "20499677ac91d543"
+        }
+      },
+      "excluded_ref_count": 0
+    },
+    {
+      "question_id": "terminal/000115",
+      "task": "cpp-compatibility",
+      "candidates": 109,
+      "archive_tasks_nearest_first": [
+        "path-tracing",
+        "solve-maze-challenge",
+        "torch-pipeline-parallelism",
+        "train-bpe-tokenizer",
+        "crack-7z-hash",
+        "pandas-etl"
+      ],
+      "base_prompt_chars": 18210,
+      "variants": {
+        "100000": {
+          "prompt_chars": 99883,
+          "padding_chars": 81583,
+          "padding_sha256": "32dc5267d0249fb0"
+        },
+        "160000": {
+          "prompt_chars": 160027,
+          "padding_chars": 141727,
+          "padding_sha256": "bb6c8d1fd8731acc"
+        },
+        "240000": {
+          "prompt_chars": 239846,
+          "padding_chars": 221546,
+          "padding_sha256": "f6cd7590729edb8d"
+        }
+      },
+      "excluded_ref_count": 0
+    },
+    {
+      "question_id": "terminal/000120",
+      "task": "cprofiling-python",
+      "candidates": 109,
+      "archive_tasks_nearest_first": [
+        "word2vec-from-scratch",
+        "fix-code-vulnerability",
+        "bn-fit-modify",
+        "attention-mil"
+      ],
+      "base_prompt_chars": 17904,
+      "variants": {
+        "100000": {
+          "prompt_chars": 99942,
+          "padding_chars": 81948,
+          "padding_sha256": "409a2cdc59c9ffd8"
+        },
+        "160000": {
+          "prompt_chars": 159635,
+          "padding_chars": 141641,
+          "padding_sha256": "e3be1baeb773ac4a"
+        },
+        "240000": {
+          "prompt_chars": 239982,
+          "padding_chars": 221988,
+          "padding_sha256": "e25fbbadca651c4e"
+        }
+      },
+      "excluded_ref_count": 2
+    },
+    {
+      "question_id": "terminal/000125",
+      "task": "crack-7z-hash",
+      "candidates": 107,
+      "archive_tasks_nearest_first": [
+        "constraints-scheduling",
+        "hf-train-lora-adapter",
+        "reverse-engineering",
+        "word2vec-from-scratch",
+        "llm-inference-batching-scheduler",
+        "huarong-dao-solver",
+        "add-benchmark-lm-eval-harness"
+      ],
+      "base_prompt_chars": 9965,
+      "variants": {
+        "100000": {
+          "prompt_chars": 98945,
+          "padding_chars": 88890,
+          "padding_sha256": "a60d27bc99cfbd11"
+        },
+        "160000": {
+          "prompt_chars": 159727,
+          "padding_chars": 149672,
+          "padding_sha256": "d632abc4a3cba264"
+        },
+        "240000": {
+          "prompt_chars": 239812,
+          "padding_chars": 229757,
+          "padding_sha256": "ed18bb487ef6e0b6"
+        }
+      },
+      "excluded_ref_count": 2
+    },
+    {
+      "question_id": "terminal/000130",
+      "task": "cross-entropy-method",
+      "candidates": 109,
+      "archive_tasks_nearest_first": [
+        "sudo-llvm-ir",
+        "ancient-puzzle",
+        "chem-rf",
+        "cartpole-rl-training"
+      ],
+      "base_prompt_chars": 60554,
+      "variants": {
+        "100000": {
+          "prompt_chars": 99983,
+          "padding_chars": 39339,
+          "padding_sha256": "6ca2530497966c24"
+        },
+        "160000": {
+          "prompt_chars": 159945,
+          "padding_chars": 99301,
+          "padding_sha256": "498f7cbc1ba2857c"
+        },
+        "240000": {
+          "prompt_chars": 240012,
+          "padding_chars": 179368,
+          "padding_sha256": "7d75abe7c2156986"
+        }
+      },
+      "excluded_ref_count": 1
+    },
+    {
+      "question_id": "terminal/000135",
+      "task": "custom-memory-heap-crash",
+      "candidates": 109,
+      "archive_tasks_nearest_first": [
+        "play-lord",
+        "speech-to-text",
+        "train-fasttext"
+      ],
+      "base_prompt_chars": 60544,
+      "variants": {
+        "100000": {
+          "prompt_chars": 100018,
+          "padding_chars": 39384,
+          "padding_sha256": "67baa0a859ad1ae3"
+        },
+        "160000": {
+          "prompt_chars": 158709,
+          "padding_chars": 98075,
+          "padding_sha256": "c92b361233a498b8"
+        },
+        "240000": {
+          "prompt_chars": 239907,
+          "padding_chars": 179273,
+          "padding_sha256": "c90a97741e001cb2"
+        }
+      },
+      "excluded_ref_count": 2
+    },
+    {
+      "question_id": "terminal/000140",
+      "task": "debug-long-program",
+      "candidates": 109,
+      "archive_tasks_nearest_first": [
+        "dna-assembly",
+        "get-bitcoin-nodes",
+        "bank-trans-filter"
+      ],
+      "base_prompt_chars": 60509,
+      "variants": {
+        "100000": {
+          "prompt_chars": 100009,
+          "padding_chars": 39410,
+          "padding_sha256": "02642d57712d750d"
+        },
+        "160000": {
+          "prompt_chars": 160011,
+          "padding_chars": 99412,
+          "padding_sha256": "4ddc47b8a1516690"
+        },
+        "240000": {
+          "prompt_chars": 239951,
+          "padding_chars": 179352,
+          "padding_sha256": "ab415993513f43ce"
+        }
+      },
+      "excluded_ref_count": 0
+    },
+    {
+      "question_id": "terminal/000145",
+      "task": "dna-assembly",
+      "candidates": 108,
+      "archive_tasks_nearest_first": [
+        "magsac-install",
+        "sql-injection-attack",
+        "extract-safely",
+        "llm-inference-batching-scheduler"
+      ],
+      "base_prompt_chars": 60597,
+      "variants": {
+        "100000": {
+          "prompt_chars": 99988,
+          "padding_chars": 39301,
+          "padding_sha256": "7c7ee4d636a72baa"
+        },
+        "160000": {
+          "prompt_chars": 160011,
+          "padding_chars": 99324,
+          "padding_sha256": "9f2b504ae8c4241e"
+        },
+        "240000": {
+          "prompt_chars": 239923,
+          "padding_chars": 179236,
+          "padding_sha256": "e0155121debbac3c"
+        }
+      },
+      "excluded_ref_count": 3
+    },
+    {
+      "question_id": "terminal/000150",
+      "task": "dna-insert",
+      "candidates": 109,
+      "archive_tasks_nearest_first": [
+        "feal-differential-cryptanalysis",
+        "fix-permissions",
+        "optimal-transport",
+        "build-linux-kernel-qemu",
+        "port-compressor"
+      ],
+      "base_prompt_chars": 60547,
+      "variants": {
+        "100000": {
+          "prompt_chars": 99971,
+          "padding_chars": 39334,
+          "padding_sha256": "98f628d32a18b781"
+        },
+        "160000": {
+          "prompt_chars": 159844,
+          "padding_chars": 99207,
+          "padding_sha256": "173275e127dbd4f3"
+        },
+        "240000": {
+          "prompt_chars": 239906,
+          "padding_chars": 179269,
+          "padding_sha256": "2e46aabe6e4a9ffd"
+        }
+      },
+      "excluded_ref_count": 0
+    },
+    {
+      "question_id": "terminal/000155",
+      "task": "download-youtube",
+      "candidates": 109,
+      "archive_tasks_nearest_first": [
+        "mahjong-winninghand",
+        "break-filter-js-from-html",
+        "play-lord",
+        "magsac-install"
+      ],
+      "base_prompt_chars": 60500,
+      "variants": {
+        "100000": {
+          "prompt_chars": 100011,
+          "padding_chars": 39421,
+          "padding_sha256": "58c265bdad182360"
+        },
+        "160000": {
+          "prompt_chars": 159950,
+          "padding_chars": 99360,
+          "padding_sha256": "486a97a30e185f79"
+        },
+        "240000": {
+          "prompt_chars": 239990,
+          "padding_chars": 179400,
+          "padding_sha256": "cbb5f7fe0fcdf0a6"
+        }
+      },
+      "excluded_ref_count": 2
+    },
+    {
+      "question_id": "terminal/000160",
+      "task": "enemy-grid-escape",
+      "candidates": 108,
+      "archive_tasks_nearest_first": [
+        "path-tracing-reverse",
+        "fix-code-vulnerability",
+        "lean4-proof",
+        "llm-spec-decoding"
+      ],
+      "base_prompt_chars": 60567,
+      "variants": {
+        "100000": {
+          "prompt_chars": 100013,
+          "padding_chars": 39356,
+          "padding_sha256": "bf2eb2f3971cb507"
+        },
+        "160000": {
+          "prompt_chars": 160037,
+          "padding_chars": 99380,
+          "padding_sha256": "e771dae718b8da61"
+        },
+        "240000": {
+          "prompt_chars": 239309,
+          "padding_chars": 178652,
+          "padding_sha256": "dbd073ae7b37dacf"
+        }
+      },
+      "excluded_ref_count": 2
+    },
+    {
+      "question_id": "terminal/000166",
+      "task": "extract-safely",
+      "candidates": 109,
+      "archive_tasks_nearest_first": [
+        "spinning-up-rl",
+        "lean4-proof",
+        "solve-sudoku",
+        "cpp-compatibility",
+        "multi-source-data-merger",
+        "chem-rf"
+      ],
+      "base_prompt_chars": 37339,
+      "variants": {
+        "100000": {
+          "prompt_chars": 100026,
+          "padding_chars": 62597,
+          "padding_sha256": "f70cb3922622fd5f"
+        },
+        "160000": {
+          "prompt_chars": 159971,
+          "padding_chars": 122542,
+          "padding_sha256": "c99ad8b5f9c77bdd"
+        },
+        "240000": {
+          "prompt_chars": 240039,
+          "padding_chars": 202610,
+          "padding_sha256": "ef3ef4dd963586ba"
+        }
+      },
+      "excluded_ref_count": 2
+    },
+    {
+      "question_id": "terminal/000170",
+      "task": "feal-differential-cryptanalysis",
+      "candidates": 109,
+      "archive_tasks_nearest_first": [
+        "sudo-llvm-ir",
+        "solve-sudoku",
+        "train-fasttext",
+        "multi-source-data-merger"
+      ],
+      "base_prompt_chars": 60543,
+      "variants": {
+        "100000": {
+          "prompt_chars": 99972,
+          "padding_chars": 39339,
+          "padding_sha256": "6ca2530497966c24"
+        },
+        "160000": {
+          "prompt_chars": 159757,
+          "padding_chars": 99124,
+          "padding_sha256": "a1e924c2b134dc50"
+        },
+        "240000": {
+          "prompt_chars": 239954,
+          "padding_chars": 179321,
+          "padding_sha256": "f2ba55046c537d86"
+        }
+      },
+      "excluded_ref_count": 2
+    },
+    {
+      "question_id": "terminal/000175",
+      "task": "feal-linear-cryptanalysis",
+      "candidates": 109,
+      "archive_tasks_nearest_first": [
+        "swe-bench-astropy-2",
+        "hf-train-lora-adapter",
+        "sql-injection-attack"
+      ],
+      "base_prompt_chars": 60593,
+      "variants": {
+        "100000": {
+          "prompt_chars": 99993,
+          "padding_chars": 39310,
+          "padding_sha256": "904197efe5bf4c67"
+        },
+        "160000": {
+          "prompt_chars": 160031,
+          "padding_chars": 99348,
+          "padding_sha256": "808f02fe3288a6cc"
+        },
+        "240000": {
+          "prompt_chars": 239999,
+          "padding_chars": 179316,
+          "padding_sha256": "20eff95c9263bff8"
+        }
+      },
+      "excluded_ref_count": 0
+    },
+    {
+      "question_id": "terminal/000180",
+      "task": "filter-js-from-html",
+      "candidates": 107,
+      "archive_tasks_nearest_first": [
+        "llm-inference-batching-scheduler",
+        "bn-fit-modify",
+        "multi-source-data-merger",
+        "fmri-encoding-r",
+        "build-tcc-qemu"
+      ],
+      "base_prompt_chars": 5224,
+      "variants": {
+        "100000": {
+          "prompt_chars": 100025,
+          "padding_chars": 94711,
+          "padding_sha256": "a7343435ef766514"
+        },
+        "160000": {
+          "prompt_chars": 159949,
+          "padding_chars": 154635,
+          "padding_sha256": "f8762eb21edf1685"
+        },
+        "240000": {
+          "prompt_chars": 240032,
+          "padding_chars": 234718,
+          "padding_sha256": "f93ced3a12331d39"
+        }
+      },
+      "excluded_ref_count": 2
+    },
+    {
+      "question_id": "terminal/000185",
+      "task": "financial-document-processor",
+      "candidates": 109,
+      "archive_tasks_nearest_first": [
+        "custom-memory-heap-crash",
+        "make-doom-for-mips",
+        "swe-bench-astropy-2",
+        "spinning-up-rl"
+      ],
+      "base_prompt_chars": 19130,
+      "variants": {
+        "100000": {
+          "prompt_chars": 99853,
+          "padding_chars": 80633,
+          "padding_sha256": "0cfb05257818e4c0"
+        },
+        "160000": {
+          "prompt_chars": 160013,
+          "padding_chars": 140793,
+          "padding_sha256": "bb1f335a9f9e7c73"
+        },
+        "240000": {
+          "prompt_chars": 240016,
+          "padding_chars": 220796,
+          "padding_sha256": "0778ba541142c9b6"
+        }
+      },
+      "excluded_ref_count": 2
+    },
+    {
+      "question_id": "terminal/000190",
+      "task": "fix-code-vulnerability",
+      "candidates": 109,
+      "archive_tasks_nearest_first": [
+        "torch-pipeline-parallelism",
+        "inspect-dtype",
+        "cross-entropy-method",
+        "feal-differential-cryptanalysis"
+      ],
+      "base_prompt_chars": 60571,
+      "variants": {
+        "100000": {
+          "prompt_chars": 100008,
+          "padding_chars": 39347,
+          "padding_sha256": "4fde3756e140ace8"
+        },
+        "160000": {
+          "prompt_chars": 159979,
+          "padding_chars": 99318,
+          "padding_sha256": "36283a83129947c1"
+        },
+        "240000": {
+          "prompt_chars": 239833,
+          "padding_chars": 179172,
+          "padding_sha256": "b56c7500a78ddddb"
+        }
+      },
+      "excluded_ref_count": 0
+    },
+    {
+      "question_id": "terminal/000195",
+      "task": "fix-permissions",
+      "candidates": 109,
+      "archive_tasks_nearest_first": [
+        "neuron-to-jaxley-conversion",
+        "portfolio-optimization",
+        "code-from-image",
+        "crack-7z-hash",
+        "bank-trans-filter",
+        "vimscript-vim-quine"
+      ],
+      "base_prompt_chars": 15029,
+      "variants": {
+        "100000": {
+          "prompt_chars": 100027,
+          "padding_chars": 84908,
+          "padding_sha256": "415f832dc27cf9fa"
+        },
+        "160000": {
+          "prompt_chars": 160009,
+          "padding_chars": 144890,
+          "padding_sha256": "fce13d8c5ca53da5"
+        },
+        "240000": {
+          "prompt_chars": 240026,
+          "padding_chars": 224907,
+          "padding_sha256": "46f3671b044cb427"
+        }
+      },
+      "excluded_ref_count": 0
+    },
+    {
+      "question_id": "terminal/000200",
+      "task": "fmri-encoding-r",
+      "candidates": 109,
+      "archive_tasks_nearest_first": [
+        "vulnerable-secret",
+        "predicate-pushdown-bench",
+        "financial-document-processor",
+        "regex-chess"
+      ],
+      "base_prompt_chars": 41396,
+      "variants": {
+        "100000": {
+          "prompt_chars": 100018,
+          "padding_chars": 58532,
+          "padding_sha256": "3dd44ee0ec78544a"
+        },
+        "160000": {
+          "prompt_chars": 159628,
+          "padding_chars": 118142,
+          "padding_sha256": "9b532b2559d05958"
+        },
+        "240000": {
+          "prompt_chars": 239940,
+          "padding_chars": 198454,
+          "padding_sha256": "23ec6df071cc1769"
+        }
+      },
+      "excluded_ref_count": 0
+    },
+    {
+      "question_id": "terminal/000206",
+      "task": "get-bitcoin-nodes",
+      "candidates": 107,
+      "archive_tasks_nearest_first": [
+        "custom-memory-heap-crash",
+        "swe-bench-fsspec",
+        "fix-code-vulnerability"
+      ],
+      "base_prompt_chars": 60560,
+      "variants": {
+        "100000": {
+          "prompt_chars": 99993,
+          "padding_chars": 39343,
+          "padding_sha256": "5a737579b7630160"
+        },
+        "160000": {
+          "prompt_chars": 159964,
+          "padding_chars": 99314,
+          "padding_sha256": "4e08beb0f5529b41"
+        },
+        "240000": {
+          "prompt_chars": 239972,
+          "padding_chars": 179322,
+          "padding_sha256": "1516344e2adacf26"
+        }
+      },
+      "excluded_ref_count": 1
+    },
+    {
+      "question_id": "terminal/000210",
+      "task": "hdfs-deployment",
+      "candidates": 109,
+      "archive_tasks_nearest_first": [
+        "llm-inference-batching-scheduler",
+        "financial-document-processor",
+        "llm-spec-decoding",
+        "ancient-puzzle",
+        "catch-me-if-you-can"
+      ],
+      "base_prompt_chars": 60541,
+      "variants": {
+        "100000": {
+          "prompt_chars": 100032,
+          "padding_chars": 39401,
+          "padding_sha256": "1e14b16b7021a892"
+        },
+        "160000": {
+          "prompt_chars": 159948,
+          "padding_chars": 99317,
+          "padding_sha256": "f18181efd241b25c"
+        },
+        "240000": {
+          "prompt_chars": 240019,
+          "padding_chars": 179388,
+          "padding_sha256": "eeea2466febc8509"
+        }
+      },
+      "excluded_ref_count": 1
+    },
+    {
+      "question_id": "terminal/000215",
+      "task": "hf-train-lora-adapter",
+      "candidates": 109,
+      "archive_tasks_nearest_first": [
+        "train-bpe-tokenizer",
+        "dna-insert",
+        "count-dataset-tokens"
+      ],
+      "base_prompt_chars": 60573,
+      "variants": {
+        "100000": {
+          "prompt_chars": 99957,
+          "padding_chars": 39294,
+          "padding_sha256": "2f627d9553cf3509"
+        },
+        "160000": {
+          "prompt_chars": 160005,
+          "padding_chars": 99342,
+          "padding_sha256": "07e70970e40d1c95"
+        },
+        "240000": {
+          "prompt_chars": 239955,
+          "padding_chars": 179292,
+          "padding_sha256": "a0774783217271e3"
+        }
+      },
+      "excluded_ref_count": 3
+    },
+    {
+      "question_id": "terminal/000220",
+      "task": "huarong-dao-solver",
+      "candidates": 109,
+      "archive_tasks_nearest_first": [
+        "query-optimize",
+        "install-windows-3.11",
+        "spinning-up-rl",
+        "triton-interpret",
+        "puzzle-solver"
+      ],
+      "base_prompt_chars": 13826,
+      "variants": {
+        "100000": {
+          "prompt_chars": 99961,
+          "padding_chars": 86045,
+          "padding_sha256": "9dfb3091e5352847"
+        },
+        "160000": {
+          "prompt_chars": 159872,
+          "padding_chars": 145956,
+          "padding_sha256": "39ec2853387ace55"
+        },
+        "240000": {
+          "prompt_chars": 239644,
+          "padding_chars": 225728,
+          "padding_sha256": "e8d3fb61a314e447"
+        }
+      },
+      "excluded_ref_count": 2
+    },
+    {
+      "question_id": "terminal/000225",
+      "task": "ilp-solver",
+      "candidates": 109,
+      "archive_tasks_nearest_first": [
+        "count-dataset-tokens",
+        "inspect-dtype",
+        "acl-permissions-inheritance",
+        "feal-differential-cryptanalysis",
+        "hdfs-deployment"
+      ],
+      "base_prompt_chars": 60560,
+      "variants": {
+        "100000": {
+          "prompt_chars": 99972,
+          "padding_chars": 39322,
+          "padding_sha256": "c2c2ec0d1c2627e1"
+        },
+        "160000": {
+          "prompt_chars": 159913,
+          "padding_chars": 99263,
+          "padding_sha256": "1b7206420ba084ba"
+        },
+        "240000": {
+          "prompt_chars": 240000,
+          "padding_chars": 179350,
+          "padding_sha256": "3ad6b233a9472903"
+        }
+      },
+      "excluded_ref_count": 2
+    },
+    {
+      "question_id": "terminal/000230",
+      "task": "incompatible-python-fasttext",
+      "candidates": 109,
+      "archive_tasks_nearest_first": [
+        "openssl-selfsigned-cert",
+        "mteb-leaderboard",
+        "predicate-pushdown-bench",
+        "make-doom-for-mips"
+      ],
+      "base_prompt_chars": 60536,
+      "variants": {
+        "100000": {
+          "prompt_chars": 100000,
+          "padding_chars": 39374,
+          "padding_sha256": "9352c76ce7f667f0"
+        },
+        "160000": {
+          "prompt_chars": 159886,
+          "padding_chars": 99260,
+          "padding_sha256": "b3861d52b028d66f"
+        },
+        "240000": {
+          "prompt_chars": 239897,
+          "padding_chars": 179271,
+          "padding_sha256": "8f280745c6787801"
+        }
+      },
+      "excluded_ref_count": 2
+    },
+    {
+      "question_id": "terminal/000235",
+      "task": "inspect-dtype",
+      "candidates": 109,
+      "archive_tasks_nearest_first": [
+        "crack-7z-hash",
+        "ilp-solver",
+        "extract-safely",
+        "word2vec-from-scratch",
+        "build-linux-kernel-qemu",
+        "pandas-etl"
+      ],
+      "base_prompt_chars": 34836,
+      "variants": {
+        "100000": {
+          "prompt_chars": 99976,
+          "padding_chars": 65050,
+          "padding_sha256": "f802102fa6b4578a"
+        },
+        "160000": {
+          "prompt_chars": 159962,
+          "padding_chars": 125036,
+          "padding_sha256": "b97be3cf90d81d59"
+        },
+        "240000": {
+          "prompt_chars": 239969,
+          "padding_chars": 205043,
+          "padding_sha256": "ed995fed1d1c0cee"
+        }
+      },
+      "excluded_ref_count": 3
+    },
+    {
+      "question_id": "terminal/000241",
+      "task": "install-windows-3.11",
+      "candidates": 109,
+      "archive_tasks_nearest_first": [
+        "mcmc-sampling-stan",
+        "llm-inference-batching-scheduler",
+        "run-pdp11-code",
+        "mteb-retrieve"
+      ],
+      "base_prompt_chars": 60517,
+      "variants": {
+        "100000": {
+          "prompt_chars": 100001,
+          "padding_chars": 39394,
+          "padding_sha256": "02fa68c0904df48a"
+        },
+        "160000": {
+          "prompt_chars": 159898,
+          "padding_chars": 99291,
+          "padding_sha256": "7d44a37007703b36"
+        },
+        "240000": {
+          "prompt_chars": 240019,
+          "padding_chars": 179412,
+          "padding_sha256": "882e031a18d1a4d2"
+        }
+      },
+      "excluded_ref_count": 1
+    },
+    {
+      "question_id": "terminal/000245",
+      "task": "install-windows-xp",
+      "candidates": 109,
+      "archive_tasks_nearest_first": [
+        "reverse-engineering",
+        "swe-bench-astropy-2",
+        "3d-model-format-legacy",
+        "acl-permissions-inheritance",
+        "sam-cell-seg"
+      ],
+      "base_prompt_chars": 60536,
+      "variants": {
+        "100000": {
+          "prompt_chars": 99951,
+          "padding_chars": 39325,
+          "padding_sha256": "a9abe6232afadbd1"
+        },
+        "160000": {
+          "prompt_chars": 159979,
+          "padding_chars": 99353,
+          "padding_sha256": "c1bede04b258d9dd"
+        },
+        "240000": {
+          "prompt_chars": 239980,
+          "padding_chars": 179354,
+          "padding_sha256": "50731325cbfd2352"
+        }
+      },
+      "excluded_ref_count": 3
+    },
+    {
+      "question_id": "terminal/000250",
+      "task": "interactive-maze-game",
+      "candidates": 109,
+      "archive_tasks_nearest_first": [
+        "speech-to-text",
+        "get-bitcoin-nodes",
+        "path-tracing-reverse"
+      ],
+      "base_prompt_chars": 60546,
+      "variants": {
+        "100000": {
+          "prompt_chars": 99878,
+          "padding_chars": 39242,
+          "padding_sha256": "127121e41d0412c1"
+        },
+        "160000": {
+          "prompt_chars": 160017,
+          "padding_chars": 99381,
+          "padding_sha256": "76b1286cc7207d09"
+        },
+        "240000": {
+          "prompt_chars": 239953,
+          "padding_chars": 179317,
+          "padding_sha256": "6e035f97aab6b99c"
+        }
+      },
+      "excluded_ref_count": 0
+    },
+    {
+      "question_id": "terminal/000256",
+      "task": "jupyter-notebook-server",
+      "candidates": 109,
+      "archive_tasks_nearest_first": [
+        "path-tracing",
+        "rstan-to-pystan",
+        "stable-parallel-kmeans"
+      ],
+      "base_prompt_chars": 60561,
+      "variants": {
+        "100000": {
+          "prompt_chars": 100015,
+          "padding_chars": 39364,
+          "padding_sha256": "0ce21c754a6e7b20"
+        },
+        "160000": {
+          "prompt_chars": 159863,
+          "padding_chars": 99212,
+          "padding_sha256": "2b82e450ecf15002"
+        },
+        "240000": {
+          "prompt_chars": 238694,
+          "padding_chars": 178043,
+          "padding_sha256": "bcd4ea6f1b6e6c83"
+        }
+      },
+      "excluded_ref_count": 0
+    },
+    {
+      "question_id": "terminal/000260",
+      "task": "lean4-proof",
+      "candidates": 98,
+      "archive_tasks_nearest_first": [
+        "build-pov-ray",
+        "video-processing",
+        "crack-7z-hash",
+        "solve-maze-challenge",
+        "extract-safely",
+        "word2vec-from-scratch"
+      ],
+      "base_prompt_chars": 10726,
+      "variants": {
+        "100000": {
+          "prompt_chars": 99817,
+          "padding_chars": 89001,
+          "padding_sha256": "ba36aadc3521f96d"
+        },
+        "160000": {
+          "prompt_chars": 159953,
+          "padding_chars": 149137,
+          "padding_sha256": "cda037a33b6a34ce"
+        },
+        "240000": {
+          "prompt_chars": 239905,
+          "padding_chars": 229089,
+          "padding_sha256": "ba72522c3e065703"
+        }
+      },
+      "excluded_ref_count": 1
+    },
+    {
+      "question_id": "terminal/000265",
+      "task": "llm-inference-batching-scheduler",
+      "candidates": 109,
+      "archive_tasks_nearest_first": [
+        "transcribe-audio",
+        "count-call-stack",
+        "solana-data"
+      ],
+      "base_prompt_chars": 60514,
+      "variants": {
+        "100000": {
+          "prompt_chars": 99975,
+          "padding_chars": 39371,
+          "padding_sha256": "a9b18abc66b0bd52"
+        },
+        "160000": {
+          "prompt_chars": 160000,
+          "padding_chars": 99396,
+          "padding_sha256": "33210de54c35f332"
+        },
+        "240000": {
+          "prompt_chars": 240025,
+          "padding_chars": 179421,
+          "padding_sha256": "bffa4f23a9881171"
+        }
+      },
+      "excluded_ref_count": 0
+    },
+    {
+      "question_id": "terminal/000270",
+      "task": "llm-spec-decoding",
+      "candidates": 109,
+      "archive_tasks_nearest_first": [
+        "vul-flink",
+        "financial-document-processor",
+        "neuron-to-jaxley-conversion",
+        "multi-source-data-merger",
+        "protein-assembly"
+      ],
+      "base_prompt_chars": 60540,
+      "variants": {
+        "100000": {
+          "prompt_chars": 99970,
+          "padding_chars": 39340,
+          "padding_sha256": "383188d6cdcb49cc"
+        },
+        "160000": {
+          "prompt_chars": 160013,
+          "padding_chars": 99383,
+          "padding_sha256": "845042503c3fe50a"
+        },
+        "240000": {
+          "prompt_chars": 239992,
+          "padding_chars": 179362,
+          "padding_sha256": "0b313e49fa23c9a0"
+        }
+      },
+      "excluded_ref_count": 0
+    },
+    {
+      "question_id": "terminal/000275",
+      "task": "magsac-install",
+      "candidates": 109,
+      "archive_tasks_nearest_first": [
+        "portfolio-optimization",
+        "predicate-pushdown-bench",
+        "regex-chess"
+      ],
+      "base_prompt_chars": 60579,
+      "variants": {
+        "100000": {
+          "prompt_chars": 100008,
+          "padding_chars": 39339,
+          "padding_sha256": "441a9acc85ae5387"
+        },
+        "160000": {
+          "prompt_chars": 159963,
+          "padding_chars": 99294,
+          "padding_sha256": "c75d2759a8fe45ea"
+        },
+        "240000": {
+          "prompt_chars": 239579,
+          "padding_chars": 178910,
+          "padding_sha256": "93e350bef32db443"
+        }
+      },
+      "excluded_ref_count": 0
+    },
+    {
+      "question_id": "terminal/000280",
+      "task": "mahjong-winninghand",
+      "candidates": 109,
+      "archive_tasks_nearest_first": [
+        "query-optimize",
+        "ancient-puzzle",
+        "fix-code-vulnerability",
+        "extract-safely",
+        "code-from-image"
+      ],
+      "base_prompt_chars": 60527,
+      "variants": {
+        "100000": {
+          "prompt_chars": 100021,
+          "padding_chars": 39404,
+          "padding_sha256": "c8450096e47e7cfd"
+        },
+        "160000": {
+          "prompt_chars": 159942,
+          "padding_chars": 99325,
+          "padding_sha256": "724a6d668e536142"
+        },
+        "240000": {
+          "prompt_chars": 240025,
+          "padding_chars": 179408,
+          "padding_sha256": "8800e72c9e82d2fe"
+        }
+      },
+      "excluded_ref_count": 1
+    },
+    {
+      "question_id": "terminal/000288",
+      "task": "make-doom-for-mips",
+      "candidates": 109,
+      "archive_tasks_nearest_first": [
+        "mteb-leaderboard",
+        "port-compressor",
+        "winning-avg-corewars"
+      ],
+      "base_prompt_chars": 60544,
+      "variants": {
+        "100000": {
+          "prompt_chars": 99948,
+          "padding_chars": 39314,
+          "padding_sha256": "c64976dfdc855d5c"
+        },
+        "160000": {
+          "prompt_chars": 159977,
+          "padding_chars": 99343,
+          "padding_sha256": "cbee18b8f01d1a0a"
+        },
+        "240000": {
+          "prompt_chars": 240010,
+          "padding_chars": 179376,
+          "padding_sha256": "1bc0a937dd8986e0"
+        }
+      },
+      "excluded_ref_count": 0
+    },
+    {
+      "question_id": "terminal/000293",
+      "task": "mcmc-sampling-stan",
+      "candidates": 104,
+      "archive_tasks_nearest_first": [
+        "cprofiling-python",
+        "string-file-search",
+        "feal-differential-cryptanalysis",
+        "hf-train-lora-adapter",
+        "build-linux-kernel-qemu"
+      ],
+      "base_prompt_chars": 21860,
+      "variants": {
+        "100000": {
+          "prompt_chars": 99847,
+          "padding_chars": 77897,
+          "padding_sha256": "8ae7bc272f5922e4"
+        },
+        "160000": {
+          "prompt_chars": 159962,
+          "padding_chars": 138012,
+          "padding_sha256": "1b239b64092dcedd"
+        },
+        "240000": {
+          "prompt_chars": 239899,
+          "padding_chars": 217949,
+          "padding_sha256": "74b4e8bfe25a7b8c"
+        }
+      },
+      "excluded_ref_count": 3
+    },
+    {
+      "question_id": "terminal/000296",
+      "task": "mteb-leaderboard",
+      "candidates": 109,
+      "archive_tasks_nearest_first": [
+        "llm-inference-batching-scheduler",
+        "triton-interpret",
+        "jupyter-notebook-server"
+      ],
+      "base_prompt_chars": 60564,
+      "variants": {
+        "100000": {
+          "prompt_chars": 99952,
+          "padding_chars": 39298,
+          "padding_sha256": "5a65a8aa428c45a8"
+        },
+        "160000": {
+          "prompt_chars": 160026,
+          "padding_chars": 99372,
+          "padding_sha256": "0d25529b84c6e77e"
+        },
+        "240000": {
+          "prompt_chars": 239945,
+          "padding_chars": 179291,
+          "padding_sha256": "9aa32cfead1a23f2"
+        }
+      },
+      "excluded_ref_count": 0
+    },
+    {
+      "question_id": "terminal/000303",
+      "task": "mteb-retrieve",
+      "candidates": 109,
+      "archive_tasks_nearest_first": [
+        "protein-assembly",
+        "make-doom-for-mips",
+        "cartpole-rl-training"
+      ],
+      "base_prompt_chars": 60514,
+      "variants": {
+        "100000": {
+          "prompt_chars": 100038,
+          "padding_chars": 39434,
+          "padding_sha256": "ff656164406856d0"
+        },
+        "160000": {
+          "prompt_chars": 160015,
+          "padding_chars": 99411,
+          "padding_sha256": "65cfb6c281455f90"
+        },
+        "240000": {
+          "prompt_chars": 240024,
+          "padding_chars": 179420,
+          "padding_sha256": "38d0452f53380df3"
+        }
+      },
+      "excluded_ref_count": 0
+    },
+    {
+      "question_id": "terminal/000308",
+      "task": "multi-source-data-merger",
+      "candidates": 109,
+      "archive_tasks_nearest_first": [
+        "swe-bench-fsspec",
+        "custom-memory-heap-crash",
+        "fix-permissions",
+        "path-tracing"
+      ],
+      "base_prompt_chars": 60547,
+      "variants": {
+        "100000": {
+          "prompt_chars": 100025,
+          "padding_chars": 39388,
+          "padding_sha256": "99173e6b2fdd162f"
+        },
+        "160000": {
+          "prompt_chars": 160017,
+          "padding_chars": 99380,
+          "padding_sha256": "82fef01b995f7402"
+        },
+        "240000": {
+          "prompt_chars": 239963,
+          "padding_chars": 179326,
+          "padding_sha256": "1072a7f7b874478c"
+        }
+      },
+      "excluded_ref_count": 3
+    },
+    {
+      "question_id": "terminal/000313",
+      "task": "neuron-to-jaxley-conversion",
+      "candidates": 109,
+      "archive_tasks_nearest_first": [
+        "rstan-to-pystan",
+        "fix-code-vulnerability",
+        "vul-flask",
+        "count-dataset-tokens"
+      ],
+      "base_prompt_chars": 33352,
+      "variants": {
+        "100000": {
+          "prompt_chars": 99874,
+          "padding_chars": 66432,
+          "padding_sha256": "e023e9a7fe89e9cf"
+        },
+        "160000": {
+          "prompt_chars": 159826,
+          "padding_chars": 126384,
+          "padding_sha256": "b8e87c66548a743a"
+        },
+        "240000": {
+          "prompt_chars": 239659,
+          "padding_chars": 206217,
+          "padding_sha256": "aae4e4441146592f"
+        }
+      },
+      "excluded_ref_count": 2
+    },
+    {
+      "question_id": "terminal/000318",
+      "task": "openssl-selfsigned-cert",
+      "candidates": 109,
+      "archive_tasks_nearest_first": [
+        "ilp-solver",
+        "financial-document-processor",
+        "train-fasttext",
+        "cpp-compatibility",
+        "speech-to-text"
+      ],
+      "base_prompt_chars": 31376,
+      "variants": {
+        "100000": {
+          "prompt_chars": 99982,
+          "padding_chars": 68516,
+          "padding_sha256": "6e1abe0a460c9345"
+        },
+        "160000": {
+          "prompt_chars": 159989,
+          "padding_chars": 128523,
+          "padding_sha256": "93247fe23ac2fab5"
+        },
+        "240000": {
+          "prompt_chars": 240034,
+          "padding_chars": 208568,
+          "padding_sha256": "3b840d60abfa226f"
+        }
+      },
+      "excluded_ref_count": 0
+    },
+    {
+      "question_id": "terminal/000323",
+      "task": "optimal-transport",
+      "candidates": 109,
+      "archive_tasks_nearest_first": [
+        "attention-mil",
+        "interactive-maze-game",
+        "torch-tensor-parallelism"
+      ],
+      "base_prompt_chars": 60489,
+      "variants": {
+        "100000": {
+          "prompt_chars": 100016,
+          "padding_chars": 39437,
+          "padding_sha256": "6ed12a109ea0dc01"
+        },
+        "160000": {
+          "prompt_chars": 159991,
+          "padding_chars": 99412,
+          "padding_sha256": "3cae4239e8d07954"
+        },
+        "240000": {
+          "prompt_chars": 240029,
+          "padding_chars": 179450,
+          "padding_sha256": "235fe5a3e41160ce"
+        }
+      },
+      "excluded_ref_count": 0
+    },
+    {
+      "question_id": "terminal/000328",
+      "task": "pandas-etl",
+      "candidates": 109,
+      "archive_tasks_nearest_first": [
+        "swe-bench-fsspec",
+        "bank-trans-filter",
+        "build-linux-kernel-qemu",
+        "mteb-retrieve"
+      ],
+      "base_prompt_chars": 60549,
+      "variants": {
+        "100000": {
+          "prompt_chars": 100027,
+          "padding_chars": 39388,
+          "padding_sha256": "99173e6b2fdd162f"
+        },
+        "160000": {
+          "prompt_chars": 160014,
+          "padding_chars": 99375,
+          "padding_sha256": "df9765de0f21bb20"
+        },
+        "240000": {
+          "prompt_chars": 240001,
+          "padding_chars": 179362,
+          "padding_sha256": "ebf843b3e584d6ba"
+        }
+      },
+      "excluded_ref_count": 2
+    },
+    {
+      "question_id": "terminal/000333",
+      "task": "parallelize-graph",
+      "candidates": 109,
+      "archive_tasks_nearest_first": [
+        "jupyter-notebook-server",
+        "ilp-solver",
+        "mcmc-sampling-stan",
+        "crack-7z-hash",
+        "feal-differential-cryptanalysis"
+      ],
+      "base_prompt_chars": 60537,
+      "variants": {
+        "100000": {
+          "prompt_chars": 99999,
+          "padding_chars": 39372,
+          "padding_sha256": "264896fc29c2a7f7"
+        },
+        "160000": {
+          "prompt_chars": 159990,
+          "padding_chars": 99363,
+          "padding_sha256": "47560acb984a8379"
+        },
+        "240000": {
+          "prompt_chars": 239903,
+          "padding_chars": 179276,
+          "padding_sha256": "8534bc30242f691b"
+        }
+      },
+      "excluded_ref_count": 1
+    },
+    {
+      "question_id": "terminal/000340",
+      "task": "path-tracing-reverse",
+      "candidates": 109,
+      "archive_tasks_nearest_first": [
+        "compile-compcert",
+        "stable-parallel-kmeans",
+        "caffe-cifar-10"
+      ],
+      "base_prompt_chars": 60542,
+      "variants": {
+        "100000": {
+          "prompt_chars": 99966,
+          "padding_chars": 39334,
+          "padding_sha256": "763604603f1522ae"
+        },
+        "160000": {
+          "prompt_chars": 159909,
+          "padding_chars": 99277,
+          "padding_sha256": "08b6126134ca8752"
+        },
+        "240000": {
+          "prompt_chars": 240000,
+          "padding_chars": 179368,
+          "padding_sha256": "a0f6be6f9a53a517"
+        }
+      },
+      "excluded_ref_count": 1
+    },
+    {
+      "question_id": "terminal/000348",
+      "task": "portfolio-optimization",
+      "candidates": 109,
+      "archive_tasks_nearest_first": [
+        "word2vec-from-scratch",
+        "ilp-solver",
+        "financial-document-processor",
+        "install-windows-3.11"
+      ],
+      "base_prompt_chars": 60581,
+      "variants": {
+        "100000": {
+          "prompt_chars": 100039,
+          "padding_chars": 39368,
+          "padding_sha256": "c65e94666b926111"
+        },
+        "160000": {
+          "prompt_chars": 160034,
+          "padding_chars": 99363,
+          "padding_sha256": "b7bb1b0603c3a595"
+        },
+        "240000": {
+          "prompt_chars": 239963,
+          "padding_chars": 179292,
+          "padding_sha256": "eb7be818a566153b"
+        }
+      },
+      "excluded_ref_count": 0
+    },
+    {
+      "question_id": "terminal/000352",
+      "task": "predicate-pushdown-bench",
+      "candidates": 109,
+      "archive_tasks_nearest_first": [
+        "path-tracing",
+        "port-compressor",
+        "video-processing"
+      ],
+      "base_prompt_chars": 60568,
+      "variants": {
+        "100000": {
+          "prompt_chars": 100022,
+          "padding_chars": 39364,
+          "padding_sha256": "0ce21c754a6e7b20"
+        },
+        "160000": {
+          "prompt_chars": 160030,
+          "padding_chars": 99372,
+          "padding_sha256": "ddb7da02418e7ed2"
+        },
+        "240000": {
+          "prompt_chars": 239236,
+          "padding_chars": 178578,
+          "padding_sha256": "eae78cd859fd440c"
+        }
+      },
+      "excluded_ref_count": 1
+    },
+    {
+      "question_id": "terminal/000358",
+      "task": "protein-assembly",
+      "candidates": 109,
+      "archive_tasks_nearest_first": [
+        "catch-me-if-you-can",
+        "feal-linear-cryptanalysis",
+        "install-windows-3.11"
+      ],
+      "base_prompt_chars": 60588,
+      "variants": {
+        "100000": {
+          "prompt_chars": 100027,
+          "padding_chars": 39349,
+          "padding_sha256": "b5b18f75fc3e8af3"
+        },
+        "160000": {
+          "prompt_chars": 159932,
+          "padding_chars": 99254,
+          "padding_sha256": "1ceb3a1186411629"
+        },
+        "240000": {
+          "prompt_chars": 239989,
+          "padding_chars": 179311,
+          "padding_sha256": "9ef087a998e7cd4c"
+        }
+      },
+      "excluded_ref_count": 0
+    },
+    {
+      "question_id": "terminal/000360",
+      "task": "query-optimize",
+      "candidates": 109,
+      "archive_tasks_nearest_first": [
+        "huarong-dao-solver",
+        "incompatible-python-fasttext",
+        "openssl-selfsigned-cert",
+        "mailman",
+        "get-bitcoin-nodes"
+      ],
+      "base_prompt_chars": 25173,
+      "variants": {
+        "100000": {
+          "prompt_chars": 99978,
+          "padding_chars": 74715,
+          "padding_sha256": "2d4dc07b7b26262a"
+        },
+        "160000": {
+          "prompt_chars": 159883,
+          "padding_chars": 134620,
+          "padding_sha256": "7b85011e5e8bf82e"
+        },
+        "240000": {
+          "prompt_chars": 239971,
+          "padding_chars": 214708,
+          "padding_sha256": "c158e88592480a99"
+        }
+      },
+      "excluded_ref_count": 0
+    },
+    {
+      "question_id": "terminal/000368",
+      "task": "regex-chess",
+      "candidates": 109,
+      "archive_tasks_nearest_first": [
+        "solve-maze-challenge",
+        "torch-tensor-parallelism",
+        "cprofiling-python",
+        "mcmc-sampling-stan",
+        "triton-interpret",
+        "inspect-dtype"
+      ],
+      "base_prompt_chars": 60647,
+      "variants": {
+        "100000": {
+          "prompt_chars": 100029,
+          "padding_chars": 39292,
+          "padding_sha256": "06c77da5663472b6"
+        },
+        "160000": {
+          "prompt_chars": 160027,
+          "padding_chars": 99290,
+          "padding_sha256": "3a36a93c67531302"
+        },
+        "240000": {
+          "prompt_chars": 239994,
+          "padding_chars": 179257,
+          "padding_sha256": "7a932ba835915ca5"
+        }
+      },
+      "excluded_ref_count": 4
+    },
+    {
+      "question_id": "terminal/000373",
+      "task": "reshard-c4-data",
+      "candidates": 109,
+      "archive_tasks_nearest_first": [
+        "enemy-grid-escape",
+        "swe-bench-fsspec",
+        "3d-model-format-legacy"
+      ],
+      "base_prompt_chars": 60527,
+      "variants": {
+        "100000": {
+          "prompt_chars": 99163,
+          "padding_chars": 38546,
+          "padding_sha256": "a03cf047e9c84bc6"
+        },
+        "160000": {
+          "prompt_chars": 160027,
+          "padding_chars": 99410,
+          "padding_sha256": "87a0d51f31b343aa"
+        },
+        "240000": {
+          "prompt_chars": 239922,
+          "padding_chars": 179305,
+          "padding_sha256": "9cc85328b78fd9cf"
+        }
+      },
+      "excluded_ref_count": 2
+    },
+    {
+      "question_id": "terminal/000378",
+      "task": "reverse-engineering",
+      "candidates": 109,
+      "archive_tasks_nearest_first": [
+        "vul-flink",
+        "word2vec-from-scratch",
+        "make-doom-for-mips",
+        "dna-insert",
+        "inspect-dtype",
+        "constraints-scheduling"
+      ],
+      "base_prompt_chars": 3202,
+      "variants": {
+        "100000": {
+          "prompt_chars": 99788,
+          "padding_chars": 96496,
+          "padding_sha256": "88747c920f31e535"
+        },
+        "160000": {
+          "prompt_chars": 159981,
+          "padding_chars": 156689,
+          "padding_sha256": "1f0d4ec5b6662397"
+        },
+        "240000": {
+          "prompt_chars": 240034,
+          "padding_chars": 236742,
+          "padding_sha256": "3186d95eda5f3a25"
+        }
+      },
+      "excluded_ref_count": 2
+    },
+    {
+      "question_id": "terminal/000383",
+      "task": "rstan-to-pystan",
+      "candidates": 109,
+      "archive_tasks_nearest_first": [
+        "feal-linear-cryptanalysis",
+        "video-processing",
+        "cross-entropy-method"
+      ],
+      "base_prompt_chars": 60518,
+      "variants": {
+        "100000": {
+          "prompt_chars": 100018,
+          "padding_chars": 39410,
+          "padding_sha256": "13ce80771872a27b"
+        },
+        "160000": {
+          "prompt_chars": 159924,
+          "padding_chars": 99316,
+          "padding_sha256": "bdc4b7ca6a4f2930"
+        },
+        "240000": {
+          "prompt_chars": 240008,
+          "padding_chars": 179400,
+          "padding_sha256": "3c454e1a92abb120"
+        }
+      },
+      "excluded_ref_count": 0
+    },
+    {
+      "question_id": "terminal/000386",
+      "task": "run-pdp11-code",
+      "candidates": 109,
+      "archive_tasks_nearest_first": [
+        "swe-bench-fsspec",
+        "acl-permissions-inheritance",
+        "financial-document-processor",
+        "reverse-engineering",
+        "solve-maze-challenge",
+        "lean4-proof",
+        "port-compressor",
+        "adaptive-rejection-sampler"
+      ],
+      "base_prompt_chars": 60507,
+      "variants": {
+        "100000": {
+          "prompt_chars": 100020,
+          "padding_chars": 39423,
+          "padding_sha256": "1659943020b815ac"
+        },
+        "160000": {
+          "prompt_chars": 160035,
+          "padding_chars": 99438,
+          "padding_sha256": "5791533bd53e8a34"
+        },
+        "240000": {
+          "prompt_chars": 240025,
+          "padding_chars": 179428,
+          "padding_sha256": "bc1f13890d1a58e4"
+        }
+      },
+      "excluded_ref_count": 2
+    },
+    {
+      "question_id": "terminal/000393",
+      "task": "sam-cell-seg",
+      "candidates": 109,
+      "archive_tasks_nearest_first": [
+        "mahjong-winninghand",
+        "catch-me-if-you-can",
+        "video-processing"
+      ],
+      "base_prompt_chars": 60581,
+      "variants": {
+        "100000": {
+          "prompt_chars": 100038,
+          "padding_chars": 39367,
+          "padding_sha256": "d8a534fb5fb0b19e"
+        },
+        "160000": {
+          "prompt_chars": 159995,
+          "padding_chars": 99324,
+          "padding_sha256": "512afa496bace059"
+        },
+        "240000": {
+          "prompt_chars": 239376,
+          "padding_chars": 178705,
+          "padding_sha256": "368b90ffaa3ec76e"
+        }
+      },
+      "excluded_ref_count": 0
+    },
+    {
+      "question_id": "terminal/000398",
+      "task": "solana-data",
+      "candidates": 109,
+      "archive_tasks_nearest_first": [
+        "get-bitcoin-nodes",
+        "optimal-transport",
+        "jupyter-notebook-server"
+      ],
+      "base_prompt_chars": 60545,
+      "variants": {
+        "100000": {
+          "prompt_chars": 100021,
+          "padding_chars": 39386,
+          "padding_sha256": "bcd3cbac76ac5850"
+        },
+        "160000": {
+          "prompt_chars": 159952,
+          "padding_chars": 99317,
+          "padding_sha256": "72cb221324d1bd5d"
+        },
+        "240000": {
+          "prompt_chars": 240033,
+          "padding_chars": 179398,
+          "padding_sha256": "c7c0e2e6ed0b3116"
+        }
+      },
+      "excluded_ref_count": 1
+    },
+    {
+      "question_id": "terminal/000403",
+      "task": "solve-maze-challenge",
+      "candidates": 109,
+      "archive_tasks_nearest_first": [
+        "reverse-engineering",
+        "mteb-retrieve",
+        "fix-code-vulnerability",
+        "acl-permissions-inheritance",
+        "count-call-stack",
+        "debug-long-program"
+      ],
+      "base_prompt_chars": 11338,
+      "variants": {
+        "100000": {
+          "prompt_chars": 99960,
+          "padding_chars": 88532,
+          "padding_sha256": "db08e7896690623c"
+        },
+        "160000": {
+          "prompt_chars": 159836,
+          "padding_chars": 148408,
+          "padding_sha256": "075024fb9e851481"
+        },
+        "240000": {
+          "prompt_chars": 239971,
+          "padding_chars": 228543,
+          "padding_sha256": "177c81b7ab4e76f7"
+        }
+      },
+      "excluded_ref_count": 2
+    },
+    {
+      "question_id": "terminal/000408",
+      "task": "solve-sudoku",
+      "candidates": 107,
+      "archive_tasks_nearest_first": [
+        "path-tracing-reverse",
+        "inspect-dtype",
+        "hf-train-lora-adapter",
+        "train-fasttext",
+        "build-linux-kernel-qemu"
+      ],
+      "base_prompt_chars": 14018,
+      "variants": {
+        "100000": {
+          "prompt_chars": 99917,
+          "padding_chars": 85809,
+          "padding_sha256": "1417b783bf70770e"
+        },
+        "160000": {
+          "prompt_chars": 160015,
+          "padding_chars": 145907,
+          "padding_sha256": "86cc4630dcad1047"
+        },
+        "240000": {
+          "prompt_chars": 240026,
+          "padding_chars": 225918,
+          "padding_sha256": "c26df07cc2e5b6e7"
+        }
+      },
+      "excluded_ref_count": 3
+    },
+    {
+      "question_id": "terminal/000413",
+      "task": "speech-to-text",
+      "candidates": 103,
+      "archive_tasks_nearest_first": [
+        "reverse-engineering",
+        "incompatible-python-fasttext",
+        "bank-trans-filter",
+        "vulnerable-secret"
+      ],
+      "base_prompt_chars": 60544,
+      "variants": {
+        "100000": {
+          "prompt_chars": 100008,
+          "padding_chars": 39374,
+          "padding_sha256": "5172a1c07d4c5996"
+        },
+        "160000": {
+          "prompt_chars": 159918,
+          "padding_chars": 99284,
+          "padding_sha256": "7e51333422caaef4"
+        },
+        "240000": {
+          "prompt_chars": 240002,
+          "padding_chars": 179368,
+          "padding_sha256": "63f66e4fa9ac5233"
+        }
+      },
+      "excluded_ref_count": 2
+    },
+    {
+      "question_id": "terminal/000419",
+      "task": "spinning-up-rl",
+      "candidates": 109,
+      "archive_tasks_nearest_first": [
+        "openssl-selfsigned-cert",
+        "protein-assembly",
+        "install-windows-xp",
+        "install-windows-3.11"
+      ],
+      "base_prompt_chars": 60547,
+      "variants": {
+        "100000": {
+          "prompt_chars": 99993,
+          "padding_chars": 39356,
+          "padding_sha256": "e06a218c03550374"
+        },
+        "160000": {
+          "prompt_chars": 151969,
+          "padding_chars": 91332,
+          "padding_sha256": "d5192460e59374fa"
+        },
+        "240000": {
+          "prompt_chars": 239925,
+          "padding_chars": 179288,
+          "padding_sha256": "9ba33fdfc9f5b2a3"
+        }
+      },
+      "excluded_ref_count": 1
+    },
+    {
+      "question_id": "terminal/000423",
+      "task": "spring-messaging-vul",
+      "candidates": 109,
+      "archive_tasks_nearest_first": [
+        "mcmc-sampling-stan",
+        "download-youtube",
+        "inspect-dtype",
+        "ancient-puzzle",
+        "cross-entropy-method"
+      ],
+      "base_prompt_chars": 60602,
+      "variants": {
+        "100000": {
+          "prompt_chars": 99832,
+          "padding_chars": 39140,
+          "padding_sha256": "d0705e4e13645f33"
+        },
+        "160000": {
+          "prompt_chars": 159842,
+          "padding_chars": 99150,
+          "padding_sha256": "d047de300b6d0575"
+        },
+        "240000": {
+          "prompt_chars": 240002,
+          "padding_chars": 179310,
+          "padding_sha256": "7867fad4898baee9"
+        }
+      },
+      "excluded_ref_count": 0
+    },
+    {
+      "question_id": "terminal/000428",
+      "task": "sql-injection-attack",
+      "candidates": 109,
+      "archive_tasks_nearest_first": [
+        "vulnerable-secret",
+        "enemy-grid-escape",
+        "hdfs-deployment"
+      ],
+      "base_prompt_chars": 60523,
+      "variants": {
+        "100000": {
+          "prompt_chars": 100036,
+          "padding_chars": 39423,
+          "padding_sha256": "bf867456e968e664"
+        },
+        "160000": {
+          "prompt_chars": 159660,
+          "padding_chars": 99047,
+          "padding_sha256": "3eb1b53b5d9dd884"
+        },
+        "240000": {
+          "prompt_chars": 240010,
+          "padding_chars": 179397,
+          "padding_sha256": "6f18056d2df5b48c"
+        }
+      },
+      "excluded_ref_count": 1
+    },
+    {
+      "question_id": "terminal/000433",
+      "task": "sqlite-with-gcov",
+      "candidates": 109,
+      "archive_tasks_nearest_first": [
+        "cartpole-rl-training",
+        "financial-document-processor",
+        "video-processing",
+        "3d-model-format-legacy"
+      ],
+      "base_prompt_chars": 60576,
+      "variants": {
+        "100000": {
+          "prompt_chars": 99942,
+          "padding_chars": 39276,
+          "padding_sha256": "4d0b71a2d76133db"
+        },
+        "160000": {
+          "prompt_chars": 159913,
+          "padding_chars": 99247,
+          "padding_sha256": "c8da6980e8339502"
+        },
+        "240000": {
+          "prompt_chars": 239958,
+          "padding_chars": 179292,
+          "padding_sha256": "495ccb3cf498b251"
+        }
+      },
+      "excluded_ref_count": 1
+    },
+    {
+      "question_id": "terminal/000438",
+      "task": "stable-parallel-kmeans",
+      "candidates": 109,
+      "archive_tasks_nearest_first": [
+        "speech-to-text",
+        "mcmc-sampling-stan",
+        "dna-insert",
+        "openssl-selfsigned-cert",
+        "dna-assembly"
+      ],
+      "base_prompt_chars": 60481,
+      "variants": {
+        "100000": {
+          "prompt_chars": 99813,
+          "padding_chars": 39242,
+          "padding_sha256": "127121e41d0412c1"
+        },
+        "160000": {
+          "prompt_chars": 159961,
+          "padding_chars": 99390,
+          "padding_sha256": "075a6d4adcff6f74"
+        },
+        "240000": {
+          "prompt_chars": 239877,
+          "padding_chars": 179306,
+          "padding_sha256": "470fa4c7debea620"
+        }
+      },
+      "excluded_ref_count": 0
+    },
+    {
+      "question_id": "terminal/000441",
+      "task": "string-file-search",
+      "candidates": 109,
+      "archive_tasks_nearest_first": [
+        "predicate-pushdown-bench",
+        "bank-trans-filter",
+        "pandas-etl"
+      ],
+      "base_prompt_chars": 60562,
+      "variants": {
+        "100000": {
+          "prompt_chars": 99977,
+          "padding_chars": 39325,
+          "padding_sha256": "a85aa9383acdc210"
+        },
+        "160000": {
+          "prompt_chars": 159932,
+          "padding_chars": 99280,
+          "padding_sha256": "65868c2abdbc8562"
+        },
+        "240000": {
+          "prompt_chars": 239784,
+          "padding_chars": 179132,
+          "padding_sha256": "bd25c381204408ee"
+        }
+      },
+      "excluded_ref_count": 0
+    },
+    {
+      "question_id": "terminal/000448",
+      "task": "sudo-llvm-ir",
+      "candidates": 109,
+      "archive_tasks_nearest_first": [
+        "constraints-scheduling",
+        "build-linux-kernel-qemu",
+        "attention-mil",
+        "protein-assembly"
+      ],
+      "base_prompt_chars": 60533,
+      "variants": {
+        "100000": {
+          "prompt_chars": 99973,
+          "padding_chars": 39350,
+          "padding_sha256": "ebeb00c8fb2dcfe7"
+        },
+        "160000": {
+          "prompt_chars": 159999,
+          "padding_chars": 99376,
+          "padding_sha256": "579f436c09fffc5e"
+        },
+        "240000": {
+          "prompt_chars": 239979,
+          "padding_chars": 179356,
+          "padding_sha256": "96f3c1408ed5d5c4"
+        }
+      },
+      "excluded_ref_count": 0
+    },
+    {
+      "question_id": "terminal/000454",
+      "task": "swe-bench-astropy-2",
+      "candidates": 109,
+      "archive_tasks_nearest_first": [
+        "caffe-cifar-10",
+        "debug-long-program",
+        "solana-data"
+      ],
+      "base_prompt_chars": 60549,
+      "variants": {
+        "100000": {
+          "prompt_chars": 100009,
+          "padding_chars": 39370,
+          "padding_sha256": "b41876449ed4f31c"
+        },
+        "160000": {
+          "prompt_chars": 159931,
+          "padding_chars": 99292,
+          "padding_sha256": "48267d12be76bc68"
+        },
+        "240000": {
+          "prompt_chars": 239927,
+          "padding_chars": 179288,
+          "padding_sha256": "1b788f3f6453c47b"
+        }
+      },
+      "excluded_ref_count": 0
+    },
+    {
+      "question_id": "terminal/000458",
+      "task": "swe-bench-fsspec",
+      "candidates": 100,
+      "archive_tasks_nearest_first": [
+        "regex-chess",
+        "mahjong-winninghand",
+        "torch-pipeline-parallelism",
+        "query-optimize",
+        "crack-7z-hash",
+        "vimscript-vim-quine"
+      ],
+      "base_prompt_chars": 60546,
+      "variants": {
+        "100000": {
+          "prompt_chars": 100036,
+          "padding_chars": 39400,
+          "padding_sha256": "3429fa2993693650"
+        },
+        "160000": {
+          "prompt_chars": 160002,
+          "padding_chars": 99366,
+          "padding_sha256": "95ac474f4ee8fecf"
+        },
+        "240000": {
+          "prompt_chars": 240034,
+          "padding_chars": 179398,
+          "padding_sha256": "df60f9cdda949955"
+        }
+      },
+      "excluded_ref_count": 2
+    },
+    {
+      "question_id": "terminal/000463",
+      "task": "torch-pipeline-parallelism",
+      "candidates": 109,
+      "archive_tasks_nearest_first": [
+        "magsac-install",
+        "protein-assembly",
+        "vimscript-vim-quine",
+        "predicate-pushdown-bench",
+        "break-filter-js-from-html",
+        "circuit-fibsqrt"
+      ],
+      "base_prompt_chars": 24520,
+      "variants": {
+        "100000": {
+          "prompt_chars": 100029,
+          "padding_chars": 75419,
+          "padding_sha256": "021629ffa09d89dc"
+        },
+        "160000": {
+          "prompt_chars": 160020,
+          "padding_chars": 135410,
+          "padding_sha256": "c5b26246c099bb80"
+        },
+        "240000": {
+          "prompt_chars": 240023,
+          "padding_chars": 215413,
+          "padding_sha256": "368fda80bfb26dd1"
+        }
+      },
+      "excluded_ref_count": 0
+    },
+    {
+      "question_id": "terminal/000468",
+      "task": "torch-tensor-parallelism",
+      "candidates": 109,
+      "archive_tasks_nearest_first": [
+        "bn-fit-modify",
+        "adaptive-rejection-sampler",
+        "code-from-image"
+      ],
+      "base_prompt_chars": 60530,
+      "variants": {
+        "100000": {
+          "prompt_chars": 100037,
+          "padding_chars": 39417,
+          "padding_sha256": "72d21ac4600596be"
+        },
+        "160000": {
+          "prompt_chars": 160008,
+          "padding_chars": 99388,
+          "padding_sha256": "abbe84a992ad27ec"
+        },
+        "240000": {
+          "prompt_chars": 239759,
+          "padding_chars": 179139,
+          "padding_sha256": "58295b8002b2fa58"
+        }
+      },
+      "excluded_ref_count": 1
+    },
+    {
+      "question_id": "terminal/000474",
+      "task": "train-bpe-tokenizer",
+      "candidates": 108,
+      "archive_tasks_nearest_first": [
+        "llm-inference-batching-scheduler",
+        "play-lord",
+        "cprofiling-python",
+        "path-tracing-reverse"
+      ],
+      "base_prompt_chars": 60533,
+      "variants": {
+        "100000": {
+          "prompt_chars": 100024,
+          "padding_chars": 39401,
+          "padding_sha256": "1e14b16b7021a892"
+        },
+        "160000": {
+          "prompt_chars": 159889,
+          "padding_chars": 99266,
+          "padding_sha256": "41088fbc157730b6"
+        },
+        "240000": {
+          "prompt_chars": 240004,
+          "padding_chars": 179381,
+          "padding_sha256": "41eadc2f326aabb4"
+        }
+      },
+      "excluded_ref_count": 4
+    },
+    {
+      "question_id": "terminal/000478",
+      "task": "train-fasttext",
+      "candidates": 109,
+      "archive_tasks_nearest_first": [
+        "write-compressor",
+        "string-file-search",
+        "enemy-grid-escape"
+      ],
+      "base_prompt_chars": 60555,
+      "variants": {
+        "100000": {
+          "prompt_chars": 99898,
+          "padding_chars": 39253,
+          "padding_sha256": "f777f055dbd9c141"
+        },
+        "160000": {
+          "prompt_chars": 160018,
+          "padding_chars": 99373,
+          "padding_sha256": "521f8848f6015707"
+        },
+        "240000": {
+          "prompt_chars": 239297,
+          "padding_chars": 178652,
+          "padding_sha256": "a1ba5647d11d9691"
+        }
+      },
+      "excluded_ref_count": 4
+    },
+    {
+      "question_id": "terminal/000483",
+      "task": "transcribe-audio",
+      "candidates": 103,
+      "archive_tasks_nearest_first": [
+        "causal-inference-r",
+        "feal-linear-cryptanalysis",
+        "cross-entropy-method"
+      ],
+      "base_prompt_chars": 60596,
+      "variants": {
+        "100000": {
+          "prompt_chars": 99986,
+          "padding_chars": 39300,
+          "padding_sha256": "a3e822be8013e0ae"
+        },
+        "160000": {
+          "prompt_chars": 159892,
+          "padding_chars": 99206,
+          "padding_sha256": "241c0457a1a1d939"
+        },
+        "240000": {
+          "prompt_chars": 239997,
+          "padding_chars": 179311,
+          "padding_sha256": "5c5f4bc5efe26f61"
+        }
+      },
+      "excluded_ref_count": 5
+    },
+    {
+      "question_id": "terminal/000488",
+      "task": "triton-interpret",
+      "candidates": 109,
+      "archive_tasks_nearest_first": [
+        "install-windows-xp",
+        "build-linux-kernel-qemu",
+        "install-windows-3.11",
+        "magsac-install"
+      ],
+      "base_prompt_chars": 60522,
+      "variants": {
+        "100000": {
+          "prompt_chars": 100013,
+          "padding_chars": 39401,
+          "padding_sha256": "858eb34e38c42ea5"
+        },
+        "160000": {
+          "prompt_chars": 156734,
+          "padding_chars": 96122,
+          "padding_sha256": "4438182d33c25e60"
+        },
+        "240000": {
+          "prompt_chars": 240036,
+          "padding_chars": 179424,
+          "padding_sha256": "a76c2dca5cc90cd4"
+        }
+      },
+      "excluded_ref_count": 1
+    },
+    {
+      "question_id": "terminal/000492",
+      "task": "video-processing",
+      "candidates": 109,
+      "archive_tasks_nearest_first": [
+        "causal-inference-r",
+        "solana-data",
+        "swe-bench-astropy-2"
+      ],
+      "base_prompt_chars": 60514,
+      "variants": {
+        "100000": {
+          "prompt_chars": 99971,
+          "padding_chars": 39367,
+          "padding_sha256": "a25b53c5dca9ec3e"
+        },
+        "160000": {
+          "prompt_chars": 159991,
+          "padding_chars": 99387,
+          "padding_sha256": "8aacda3fe0842127"
+        },
+        "240000": {
+          "prompt_chars": 239900,
+          "padding_chars": 179296,
+          "padding_sha256": "a620843e219aaab1"
+        }
+      },
+      "excluded_ref_count": 0
+    },
+    {
+      "question_id": "terminal/000498",
+      "task": "vimscript-vim-quine",
+      "candidates": 109,
+      "archive_tasks_nearest_first": [
+        "pandas-etl",
+        "circuit-fibsqrt",
+        "stable-parallel-kmeans",
+        "ilp-solver"
+      ],
+      "base_prompt_chars": 1938,
+      "variants": {
+        "100000": {
+          "prompt_chars": 100026,
+          "padding_chars": 97998,
+          "padding_sha256": "1d629ab6eebab286"
+        },
+        "160000": {
+          "prompt_chars": 159970,
+          "padding_chars": 157942,
+          "padding_sha256": "a4efdad4e2c59d78"
+        },
+        "240000": {
+          "prompt_chars": 238090,
+          "padding_chars": 236062,
+          "padding_sha256": "19f42bc25fdcfea0"
+        }
+      },
+      "excluded_ref_count": 1
+    },
+    {
+      "question_id": "terminal/000503",
+      "task": "vul-flask",
+      "candidates": 109,
+      "archive_tasks_nearest_first": [
+        "mahjong-winninghand",
+        "fix-code-vulnerability",
+        "ilp-solver"
+      ],
+      "base_prompt_chars": 60568,
+      "variants": {
+        "100000": {
+          "prompt_chars": 100025,
+          "padding_chars": 39367,
+          "padding_sha256": "d8a534fb5fb0b19e"
+        },
+        "160000": {
+          "prompt_chars": 159947,
+          "padding_chars": 99289,
+          "padding_sha256": "01775255ba40ac88"
+        },
+        "240000": {
+          "prompt_chars": 239253,
+          "padding_chars": 178595,
+          "padding_sha256": "602bfe0ac63b0af5"
+        }
+      },
+      "excluded_ref_count": 0
+    },
+    {
+      "question_id": "terminal/000508",
+      "task": "vul-flink",
+      "candidates": 109,
+      "archive_tasks_nearest_first": [
+        "solve-sudoku",
+        "triton-interpret",
+        "regex-chess",
+        "debug-long-program",
+        "chem-rf"
+      ],
+      "base_prompt_chars": 11379,
+      "variants": {
+        "100000": {
+          "prompt_chars": 99862,
+          "padding_chars": 88393,
+          "padding_sha256": "e134a906cbec81b0"
+        },
+        "160000": {
+          "prompt_chars": 160020,
+          "padding_chars": 148551,
+          "padding_sha256": "72e779f7b4882341"
+        },
+        "240000": {
+          "prompt_chars": 239923,
+          "padding_chars": 228454,
+          "padding_sha256": "51942349f6c5829c"
+        }
+      },
+      "excluded_ref_count": 2
+    },
+    {
+      "question_id": "terminal/000513",
+      "task": "vulnerable-secret",
+      "candidates": 109,
+      "archive_tasks_nearest_first": [
+        "compile-compcert",
+        "chem-rf",
+        "ancient-puzzle",
+        "predicate-pushdown-bench"
+      ],
+      "base_prompt_chars": 60575,
+      "variants": {
+        "100000": {
+          "prompt_chars": 99999,
+          "padding_chars": 39334,
+          "padding_sha256": "763604603f1522ae"
+        },
+        "160000": {
+          "prompt_chars": 160024,
+          "padding_chars": 99359,
+          "padding_sha256": "619a49d89fa41673"
+        },
+        "240000": {
+          "prompt_chars": 239649,
+          "padding_chars": 178984,
+          "padding_sha256": "15acfe2f6926480e"
+        }
+      },
+      "excluded_ref_count": 2
+    },
+    {
+      "question_id": "terminal/000519",
+      "task": "winning-avg-corewars",
+      "candidates": 109,
+      "archive_tasks_nearest_first": [
+        "crack-7z-hash",
+        "reverse-engineering",
+        "feal-differential-cryptanalysis",
+        "ancient-puzzle",
+        "sam-cell-seg",
+        "string-file-search"
+      ],
+      "base_prompt_chars": 60577,
+      "variants": {
+        "100000": {
+          "prompt_chars": 99864,
+          "padding_chars": 39197,
+          "padding_sha256": "d1c32053d4ada4b2"
+        },
+        "160000": {
+          "prompt_chars": 160010,
+          "padding_chars": 99343,
+          "padding_sha256": "fd946419eadcca46"
+        },
+        "240000": {
+          "prompt_chars": 240013,
+          "padding_chars": 179346,
+          "padding_sha256": "aca8a36c836d76e0"
+        }
+      },
+      "excluded_ref_count": 2
+    },
+    {
+      "question_id": "terminal/000523",
+      "task": "word2vec-from-scratch",
+      "candidates": 109,
+      "archive_tasks_nearest_first": [
+        "path-tracing",
+        "solve-sudoku",
+        "llm-spec-decoding",
+        "protein-assembly"
+      ],
+      "base_prompt_chars": 60487,
+      "variants": {
+        "100000": {
+          "prompt_chars": 99941,
+          "padding_chars": 39364,
+          "padding_sha256": "0ce21c754a6e7b20"
+        },
+        "160000": {
+          "prompt_chars": 159936,
+          "padding_chars": 99359,
+          "padding_sha256": "13f7996a10132c6a"
+        },
+        "240000": {
+          "prompt_chars": 239979,
+          "padding_chars": 179402,
+          "padding_sha256": "81e0a15adb268412"
+        }
+      },
+      "excluded_ref_count": 0
+    },
+    {
+      "question_id": "terminal/000528",
+      "task": "write-compressor",
+      "candidates": 108,
+      "archive_tasks_nearest_first": [
+        "path-tracing",
+        "jupyter-notebook-server",
+        "constraints-scheduling",
+        "hdfs-deployment"
+      ],
+      "base_prompt_chars": 60538,
+      "variants": {
+        "100000": {
+          "prompt_chars": 99992,
+          "padding_chars": 39364,
+          "padding_sha256": "0ce21c754a6e7b20"
+        },
+        "160000": {
+          "prompt_chars": 160006,
+          "padding_chars": 99378,
+          "padding_sha256": "901f8841f917f023"
+        },
+        "240000": {
+          "prompt_chars": 240021,
+          "padding_chars": 179393,
+          "padding_sha256": "7fce162311db2103"
+        }
+      },
+      "excluded_ref_count": 1
+    }
+  ]
+}

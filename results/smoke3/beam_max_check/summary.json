@@ -1,0 +1,29 @@
+{
+  "accuracy": 1.0,
+  "correct": 2,
+  "excluded": 0,
+  "excluded_by_reason": {},
+  "groups": {
+    "terminal|3d-model-format-legacy||uncertainty": {
+      "accuracy": 1.0,
+      "excluded": 0,
+      "hallucination_rate": 0.0,
+      "n": 1,
+      "scored": 1
+    },
+    "terminal|acl-permissions-inheritance||uncertainty": {
+      "accuracy": 1.0,
+      "excluded": 0,
+      "hallucination_rate": 0.0,
+      "n": 1,
+      "scored": 1
+    }
+  },
+  "model_requested": "reflection/beam-1.0-501b-a23b",
+  "provider": "openrouter",
+  "records": 2,
+  "scored": 2,
+  "selected": 2,
+  "truncated": 0,
+  "truncated_scored": 0
+}

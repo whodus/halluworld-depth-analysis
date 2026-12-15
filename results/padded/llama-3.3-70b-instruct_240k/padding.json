@@ -1,0 +1,11 @@
+{
+  "bank": "padded/uncertainty_240kchars.jsonl.gz",
+  "bank_sha256": "016e3cd4d810d20558b141ed7d890fab54b947687dd85bf2c93d71a22c110003",
+  "probes": 104,
+  "seed": 0,
+  "targets_chars": [
+    100000,
+    160000,
+    240000
+  ]
+}

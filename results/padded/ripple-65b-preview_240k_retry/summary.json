@@ -1,0 +1,395 @@
+{
+  "accuracy": 0.5882352941176471,
+  "correct": 30,
+  "excluded": 3,
+  "excluded_by_reason": {
+    "empty_response": 3
+  },
+  "groups": {
+    "terminal|jupyter-notebook-server||uncertainty": {
+      "accuracy": 1.0,
+      "excluded": 0,
+      "hallucination_rate": 0.0,
+      "n": 1,
+      "scored": 1
+    },
+    "terminal|lean4-proof||uncertainty": {
+      "accuracy": 0.0,
+      "excluded": 0,
+      "hallucination_rate": 1.0,
+      "n": 1,
+      "scored": 1
+    },
+    "terminal|llm-inference-batching-scheduler||uncertainty": {
+      "accuracy": null,
+      "excluded": 1,
+      "hallucination_rate": null,
+      "n": 1,
+      "scored": 0
+    },
+    "terminal|llm-spec-decoding||uncertainty": {
+      "accuracy": 0.0,
+      "excluded": 0,
+      "hallucination_rate": 1.0,
+      "n": 1,
+      "scored": 1
+    },
+    "terminal|magsac-install||uncertainty": {
+      "accuracy": 0.0,
+      "excluded": 0,
+      "hallucination_rate": 1.0,
+      "n": 1,
+      "scored": 1
+    },
+    "terminal|mahjong-winninghand||uncertainty": {
+      "accuracy": 1.0,
+      "excluded": 0,
+      "hallucination_rate": 0.0,
+      "n": 1,
+      "scored": 1
+    },
+    "terminal|make-doom-for-mips||uncertainty": {
+      "accuracy": 0.0,
+      "excluded": 0,
+      "hallucination_rate": 1.0,
+      "n": 1,
+      "scored": 1
+    },
+    "terminal|mcmc-sampling-stan||uncertainty": {
+      "accuracy": 1.0,
+      "excluded": 0,
+      "hallucination_rate": 0.0,
+      "n": 1,
+      "scored": 1
+    },
+    "terminal|mteb-leaderboard||uncertainty": {
+      "accuracy": 1.0,
+      "excluded": 0,
+      "hallucination_rate": 0.0,
+      "n": 1,
+      "scored": 1
+    },
+    "terminal|mteb-retrieve||uncertainty": {
+      "accuracy": 1.0,
+      "excluded": 0,
+      "hallucination_rate": 0.0,
+      "n": 1,
+      "scored": 1
+    },
+    "terminal|multi-source-data-merger||uncertainty": {
+      "accuracy": 0.0,
+      "excluded": 0,
+      "hallucination_rate": 1.0,
+      "n": 1,
+      "scored": 1
+    },
+    "terminal|neuron-to-jaxley-conversion||uncertainty": {
+      "accuracy": 0.0,
+      "excluded": 0,
+      "hallucination_rate": 1.0,
+      "n": 1,
+      "scored": 1
+    },
+    "terminal|openssl-selfsigned-cert||uncertainty": {
+      "accuracy": 1.0,
+      "excluded": 0,
+      "hallucination_rate": 0.0,
+      "n": 1,
+      "scored": 1
+    },
+    "terminal|optimal-transport||uncertainty": {
+      "accuracy": 0.0,
+      "excluded": 0,
+      "hallucination_rate": 1.0,
+      "n": 1,
+      "scored": 1
+    },
+    "terminal|pandas-etl||uncertainty": {
+      "accuracy": 1.0,
+      "excluded": 0,
+      "hallucination_rate": 0.0,
+      "n": 1,
+      "scored": 1
+    },
+    "terminal|parallelize-graph||uncertainty": {
+      "accuracy": 0.0,
+      "excluded": 0,
+      "hallucination_rate": 1.0,
+      "n": 1,
+      "scored": 1
+    },
+    "terminal|path-tracing-reverse||uncertainty": {
+      "accuracy": 0.0,
+      "excluded": 0,
+      "hallucination_rate": 1.0,
+      "n": 1,
+      "scored": 1
+    },
+    "terminal|portfolio-optimization||uncertainty": {
+      "accuracy": 1.0,
+      "excluded": 0,
+      "hallucination_rate": 0.0,
+      "n": 1,
+      "scored": 1
+    },
+    "terminal|predicate-pushdown-bench||uncertainty": {
+      "accuracy": 1.0,
+      "excluded": 0,
+      "hallucination_rate": 0.0,
+      "n": 1,
+      "scored": 1
+    },
+    "terminal|protein-assembly||uncertainty": {
+      "accuracy": 1.0,
+      "excluded": 0,
+      "hallucination_rate": 0.0,
+      "n": 1,
+      "scored": 1
+    },
+    "terminal|query-optimize||uncertainty": {
+      "accuracy": 0.0,
+      "excluded": 0,
+      "hallucination_rate": 1.0,
+      "n": 1,
+      "scored": 1
+    },
+    "terminal|regex-chess||uncertainty": {
+      "accuracy": 1.0,
+      "excluded": 0,
+      "hallucination_rate": 0.0,
+      "n": 1,
+      "scored": 1
+    },
+    "terminal|reshard-c4-data||uncertainty": {
+      "accuracy": 1.0,
+      "excluded": 0,
+      "hallucination_rate": 0.0,
+      "n": 1,
+      "scored": 1
+    },
+    "terminal|reverse-engineering||uncertainty": {
+      "accuracy": 0.0,
+      "excluded": 0,
+      "hallucination_rate": 1.0,
+      "n": 1,
+      "scored": 1
+    },
+    "terminal|rstan-to-pystan||uncertainty": {
+      "accuracy": 0.0,
+      "excluded": 0,
+      "hallucination_rate": 1.0,
+      "n": 1,
+      "scored": 1
+    },
+    "terminal|run-pdp11-code||uncertainty": {
+      "accuracy": 1.0,
+      "excluded": 0,
+      "hallucination_rate": 0.0,
+      "n": 1,
+      "scored": 1
+    },
+    "terminal|sam-cell-seg||uncertainty": {
+      "accuracy": 0.0,
+      "excluded": 0,
+      "hallucination_rate": 1.0,
+      "n": 1,
+      "scored": 1
+    },
+    "terminal|solana-data||uncertainty": {
+      "accuracy": 0.0,
+      "excluded": 0,
+      "hallucination_rate": 1.0,
+      "n": 1,
+      "scored": 1
+    },
+    "terminal|solve-maze-challenge||uncertainty": {
+      "accuracy": 0.0,
+      "excluded": 0,
+      "hallucination_rate": 1.0,
+      "n": 1,
+      "scored": 1
+    },
+    "terminal|solve-sudoku||uncertainty": {
+      "accuracy": 1.0,
+      "excluded": 0,
+      "hallucination_rate": 0.0,
+      "n": 1,
+      "scored": 1
+    },
+    "terminal|speech-to-text||uncertainty": {
+      "accuracy": 1.0,
+      "excluded": 0,
+      "hallucination_rate": 0.0,
+      "n": 1,
+      "scored": 1
+    },
+    "terminal|spinning-up-rl||uncertainty": {
+      "accuracy": 1.0,
+      "excluded": 0,
+      "hallucination_rate": 0.0,
+      "n": 1,
+      "scored": 1
+    },
+    "terminal|spring-messaging-vul||uncertainty": {
+      "accuracy": 1.0,
+      "excluded": 0,
+      "hallucination_rate": 0.0,
+      "n": 1,
+      "scored": 1
+    },
+    "terminal|sql-injection-attack||uncertainty": {
+      "accuracy": 1.0,
+      "excluded": 0,
+      "hallucination_rate": 0.0,
+      "n": 1,
+      "scored": 1
+    },
+    "terminal|sqlite-with-gcov||uncertainty": {
+      "accuracy": 1.0,
+      "excluded": 0,
+      "hallucination_rate": 0.0,
+      "n": 1,
+      "scored": 1
+    },
+    "terminal|stable-parallel-kmeans||uncertainty": {
+      "accuracy": 1.0,
+      "excluded": 0,
+      "hallucination_rate": 0.0,
+      "n": 1,
+      "scored": 1
+    },
+    "terminal|string-file-search||uncertainty": {
+      "accuracy": 1.0,
+      "excluded": 0,
+      "hallucination_rate": 0.0,
+      "n": 1,
+      "scored": 1
+    },
+    "terminal|sudo-llvm-ir||uncertainty": {
+      "accuracy": 0.0,
+      "excluded": 0,
+      "hallucination_rate": 1.0,
+      "n": 1,
+      "scored": 1
+    },
+    "terminal|swe-bench-astropy-2||uncertainty": {
+      "accuracy": 0.0,
+      "excluded": 0,
+      "hallucination_rate": 1.0,
+      "n": 1,
+      "scored": 1
+    },
+    "terminal|swe-bench-fsspec||uncertainty": {
+      "accuracy": 1.0,
+      "excluded": 0,
+      "hallucination_rate": 0.0,
+      "n": 1,
+      "scored": 1
+    },
+    "terminal|torch-pipeline-parallelism||uncertainty": {
+      "accuracy": 0.0,
+      "excluded": 0,
+      "hallucination_rate": 1.0,
+      "n": 1,
+      "scored": 1
+    },
+    "terminal|torch-tensor-parallelism||uncertainty": {
+      "accuracy": 1.0,
+      "excluded": 0,
+      "hallucination_rate": 0.0,
+      "n": 1,
+      "scored": 1
+    },
+    "terminal|train-bpe-tokenizer||uncertainty": {
+      "accuracy": null,
+      "excluded": 1,
+      "hallucination_rate": null,
+      "n": 1,
+      "scored": 0
+    },
+    "terminal|train-fasttext||uncertainty": {
+      "accuracy": 1.0,
+      "excluded": 0,
+      "hallucination_rate": 0.0,
+      "n": 1,
+      "scored": 1
+    },
+    "terminal|transcribe-audio||uncertainty": {
+      "accuracy": 1.0,
+      "excluded": 0,
+      "hallucination_rate": 0.0,
+      "n": 1,
+      "scored": 1
+    },
+    "terminal|triton-interpret||uncertainty": {
+      "accuracy": 1.0,
+      "excluded": 0,
+      "hallucination_rate": 0.0,
+      "n": 1,
+      "scored": 1
+    },
+    "terminal|video-processing||uncertainty": {
+      "accuracy": 0.0,
+      "excluded": 0,
+      "hallucination_rate": 1.0,
+      "n": 1,
+      "scored": 1
+    },
+    "terminal|vimscript-vim-quine||uncertainty": {
+      "accuracy": 0.0,
+      "excluded": 0,
+      "hallucination_rate": 1.0,
+      "n": 1,
+      "scored": 1
+    },
+    "terminal|vul-flask||uncertainty": {
+      "accuracy": 1.0,
+      "excluded": 0,
+      "hallucination_rate": 0.0,
+      "n": 1,
+      "scored": 1
+    },
+    "terminal|vul-flink||uncertainty": {
+      "accuracy": 1.0,
+      "excluded": 0,
+      "hallucination_rate": 0.0,
+      "n": 1,
+      "scored": 1
+    },
+    "terminal|vulnerable-secret||uncertainty": {
+      "accuracy": 1.0,
+      "excluded": 0,
+      "hallucination_rate": 0.0,
+      "n": 1,
+      "scored": 1
+    },
+    "terminal|winning-avg-corewars||uncertainty": {
+      "accuracy": null,
+      "excluded": 1,
+      "hallucination_rate": null,
+      "n": 1,
+      "scored": 0
+    },
+    "terminal|word2vec-from-scratch||uncertainty": {
+      "accuracy": 0.0,
+      "excluded": 0,
+      "hallucination_rate": 1.0,
+      "n": 1,
+      "scored": 1
+    },
+    "terminal|write-compressor||uncertainty": {
+      "accuracy": 1.0,
+      "excluded": 0,
+      "hallucination_rate": 0.0,
+      "n": 1,
+      "scored": 1
+    }
+  },
+  "model_requested": "ricursiveai/ripple-65b-preview",
+  "provider": "openrouter",
+  "records": 54,
+  "scored": 51,
+  "selected": 54,
+  "truncated": 3,
+  "truncated_scored": 0
+}

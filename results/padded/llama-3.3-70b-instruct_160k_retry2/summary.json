@@ -1,0 +1,71 @@
+{
+  "accuracy": 0.625,
+  "correct": 5,
+  "excluded": 0,
+  "excluded_by_reason": {},
+  "groups": {
+    "terminal|triton-interpret||uncertainty": {
+      "accuracy": 1.0,
+      "excluded": 0,
+      "hallucination_rate": 0.0,
+      "n": 1,
+      "scored": 1
+    },
+    "terminal|vimscript-vim-quine||uncertainty": {
+      "accuracy": 1.0,
+      "excluded": 0,
+      "hallucination_rate": 0.0,
+      "n": 1,
+      "scored": 1
+    },
+    "terminal|vul-flask||uncertainty": {
+      "accuracy": 1.0,
+      "excluded": 0,
+      "hallucination_rate": 0.0,
+      "n": 1,
+      "scored": 1
+    },
+    "terminal|vul-flink||uncertainty": {
+      "accuracy": 0.0,
+      "excluded": 0,
+      "hallucination_rate": 1.0,
+      "n": 1,
+      "scored": 1
+    },
+    "terminal|vulnerable-secret||uncertainty": {
+      "accuracy": 0.0,
+      "excluded": 0,
+      "hallucination_rate": 1.0,
+      "n": 1,
+      "scored": 1
+    },
+    "terminal|winning-avg-corewars||uncertainty": {
+      "accuracy": 1.0,
+      "excluded": 0,
+      "hallucination_rate": 0.0,
+      "n": 1,
+      "scored": 1
+    },
+    "terminal|word2vec-from-scratch||uncertainty": {
+      "accuracy": 0.0,
+      "excluded": 0,
+      "hallucination_rate": 1.0,
+      "n": 1,
+      "scored": 1
+    },
+    "terminal|write-compressor||uncertainty": {
+      "accuracy": 1.0,
+      "excluded": 0,
+      "hallucination_rate": 0.0,
+      "n": 1,
+      "scored": 1
+    }
+  },
+  "model_requested": "meta-llama/llama-3.3-70b-instruct",
+  "provider": "openrouter",
+  "records": 8,
+  "scored": 8,
+  "selected": 8,
+  "truncated": 0,
+  "truncated_scored": 0
+}
