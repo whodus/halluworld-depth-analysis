@@ -54,8 +54,8 @@ halluworld terminal eval --provider anthropic --model claude-haiku-5-5 --probe-t
 halluworld terminal eval --provider anthropic --model claude-haiku-5-5 --probe-types uncertainty --max-tokens 256  --out results/u_haiku_256
 ```
 
-Each `results/<run>/` holds the harness's untouched `results.jsonl` (one record per probe), `summary.json`
-and `manifest.json` (config, git SHA, package versions). `u_haiku_256` was originally written as
+Each `results/<run>/` holds the harness's `results.jsonl` (one record per probe, with the gated question,
+answer and response text removed by `strip_results.py`), `summary.json` and `manifest.json` (config, git SHA, package versions). `u_haiku_256` was originally written as
 `u_haiku_test`; only the folder was renamed.
 
 ## Limitations

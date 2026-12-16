@@ -130,7 +130,7 @@ def main() -> int:
                              f"available, need {need}")
 
         entry = {"question_id": rec.question_id, "task": rec.task_or_level,
-                 "excluded_refs": sorted(refs), "candidates": len(candidates),
+                 "excluded_ref_count": len(refs), "candidates": len(candidates),
                  "archive_tasks_nearest_first": used, "base_prompt_chars": base_chars,
                  "variants": {}}
         for t in targets:

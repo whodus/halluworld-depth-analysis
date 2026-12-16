@@ -27,6 +27,7 @@
     {
       "question_id": "terminal/000004",
       "task": "3d-model-format-legacy",
+      "excluded_ref_count": 2,
       "candidates": 109,
       "archive_tasks_nearest_first": [
         "mteb-leaderboard",
@@ -50,12 +51,12 @@
           "padding_chars": 179248,
           "padding_sha256": "feca2382d3aa4ab6"
         }
-      },
-      "excluded_ref_count": 2
+      }
     },
     {
       "question_id": "terminal/000009",
       "task": "acl-permissions-inheritance",
+      "excluded_ref_count": 1,
       "candidates": 109,
       "archive_tasks_nearest_first": [
         "3d-model-format-legacy",
@@ -81,12 +82,12 @@
           "padding_chars": 225348,
           "padding_sha256": "e2f5034d5d88d160"
         }
-      },
-      "excluded_ref_count": 1
+      }
     },
     {
       "question_id": "terminal/000014",
       "task": "adaptive-rejection-sampler",
+      "excluded_ref_count": 4,
       "candidates": 108,
       "archive_tasks_nearest_first": [
         "build-pov-ray",
@@ -111,12 +112,12 @@
           "padding_chars": 179310,
           "padding_sha256": "56852aba1e4061b0"
         }
-      },
-      "excluded_ref_count": 4
+      }
     },
     {
       "question_id": "terminal/000019",
       "task": "add-benchmark-lm-eval-harness",
+      "excluded_ref_count": 2,
       "candidates": 109,
       "archive_tasks_nearest_first": [
         "jupyter-notebook-server",
@@ -141,12 +142,12 @@
           "padding_chars": 178713,
           "padding_sha256": "386d3f09d80daae7"
         }
-      },
-      "excluded_ref_count": 2
+      }
     },
     {
       "question_id": "terminal/000025",
       "task": "ancient-puzzle",
+      "excluded_ref_count": 1,
       "candidates": 109,
       "archive_tasks_nearest_first": [
         "train-fasttext",
@@ -173,12 +174,12 @@
           "padding_chars": 233106,
           "padding_sha256": "2ba27a957de78007"
         }
-      },
-      "excluded_ref_count": 1
+      }
     },
     {
       "question_id": "terminal/000029",
       "task": "attention-mil",
+      "excluded_ref_count": 1,
       "candidates": 109,
       "archive_tasks_nearest_first": [
         "bank-trans-filter",
@@ -202,12 +203,12 @@
           "padding_chars": 179315,
           "padding_sha256": "68de8ca9b8390373"
         }
-      },
-      "excluded_ref_count": 1
+      }
     },
     {
       "question_id": "terminal/000034",
       "task": "bank-trans-filter",
+      "excluded_ref_count": 2,
       "candidates": 109,
       "archive_tasks_nearest_first": [
         "train-fasttext",
@@ -231,12 +232,12 @@
           "padding_chars": 179347,
           "padding_sha256": "dae1d965253f3307"
         }
-      },
-      "excluded_ref_count": 2
+      }
     },
     {
       "question_id": "terminal/000039",
       "task": "bn-fit-modify",
+      "excluded_ref_count": 2,
       "candidates": 109,
       "archive_tasks_nearest_first": [
         "code-from-image",
@@ -261,12 +262,12 @@
           "padding_chars": 179401,
           "padding_sha256": "5d5d80da36ee503f"
         }
-      },
-      "excluded_ref_count": 2
+      }
     },
     {
       "question_id": "terminal/000045",
       "task": "break-filter-js-from-html",
+      "excluded_ref_count": 1,
       "candidates": 108,
       "archive_tasks_nearest_first": [
         "torch-tensor-parallelism",
@@ -293,12 +294,12 @@
           "padding_chars": 226182,
           "padding_sha256": "9066a8160a1856ef"
         }
-      },
-      "excluded_ref_count": 1
+      }
     },
     {
       "question_id": "terminal/000049",
       "task": "build-linux-kernel-qemu",
+      "excluded_ref_count": 1,
       "candidates": 109,
       "archive_tasks_nearest_first": [
         "extract-safely",
@@ -324,12 +325,12 @@
           "padding_chars": 203861,
           "padding_sha256": "df5fdc1187270b0d"
         }
-      },
-      "excluded_ref_count": 1
+      }
     },
     {
       "question_id": "terminal/000055",
       "task": "build-pov-ray",
+      "excluded_ref_count": 1,
       "candidates": 109,
       "archive_tasks_nearest_first": [
         "filter-js-from-html",
@@ -357,12 +358,12 @@
           "padding_chars": 174819,
           "padding_sha256": "37606487e63cc36a"
         }
-      },
-      "excluded_ref_count": 1
+      }
     },
     {
       "question_id": "terminal/000059",
       "task": "build-tcc-qemu",
+      "excluded_ref_count": 1,
       "candidates": 109,
       "archive_tasks_nearest_first": [
         "mahjong-winninghand",
@@ -387,12 +388,12 @@
           "padding_chars": 179316,
           "padding_sha256": "921a20a469dfb68b"
         }
-      },
-      "excluded_ref_count": 1
+      }
     },
     {
       "question_id": "terminal/000064",
       "task": "caffe-cifar-10",
+      "excluded_ref_count": 0,
       "candidates": 109,
       "archive_tasks_nearest_first": [
         "code-from-image",
@@ -417,12 +418,12 @@
           "padding_chars": 179318,
           "padding_sha256": "a12d92400f49bea9"
         }
-      },
-      "excluded_ref_count": 0
+      }
     },
     {
       "question_id": "terminal/000070",
       "task": "cartpole-rl-training",
+      "excluded_ref_count": 2,
       "candidates": 109,
       "archive_tasks_nearest_first": [
         "winning-avg-corewars",
@@ -447,12 +448,12 @@
           "padding_chars": 179383,
           "padding_sha256": "ab5725661b5ce227"
         }
-      },
-      "excluded_ref_count": 2
+      }
     },
     {
       "question_id": "terminal/000076",
       "task": "causal-inference-r",
+      "excluded_ref_count": 0,
       "candidates": 109,
       "archive_tasks_nearest_first": [
         "mailman",
@@ -477,12 +478,12 @@
           "padding_chars": 179162,
           "padding_sha256": "78bff795b7938a21"
         }
-      },
-      "excluded_ref_count": 0
+      }
     },
     {
       "question_id": "terminal/000080",
       "task": "chem-rf",
+      "excluded_ref_count": 1,
       "candidates": 109,
       "archive_tasks_nearest_first": [
         "openssl-selfsigned-cert",
@@ -507,12 +508,12 @@
           "padding_chars": 179214,
           "padding_sha256": "857f2f0b088d27cf"
         }
-      },
-      "excluded_ref_count": 1
+      }
     },
     {
       "question_id": "terminal/000085",
       "task": "circuit-fibsqrt",
+      "excluded_ref_count": 0,
       "candidates": 109,
       "archive_tasks_nearest_first": [
         "count-dataset-tokens",
@@ -539,12 +540,12 @@
           "padding_chars": 179180,
           "padding_sha256": "ecedad80da6f7804"
         }
-      },
-      "excluded_ref_count": 0
+      }
     },
     {
       "question_id": "terminal/000090",
       "task": "code-from-image",
+      "excluded_ref_count": 3,
       "candidates": 100,
       "archive_tasks_nearest_first": [
         "string-file-search",
@@ -570,12 +571,12 @@
           "padding_chars": 179111,
           "padding_sha256": "bd5412d49670c2ae"
         }
-      },
-      "excluded_ref_count": 3
+      }
     },
     {
       "question_id": "terminal/000095",
       "task": "compile-compcert",
+      "excluded_ref_count": 0,
       "candidates": 109,
       "archive_tasks_nearest_first": [
         "add-benchmark-lm-eval-harness",
@@ -599,12 +600,12 @@
           "padding_chars": 179291,
           "padding_sha256": "e18f7ace9cfdfa70"
         }
-      },
-      "excluded_ref_count": 0
+      }
     },
     {
       "question_id": "terminal/000100",
       "task": "constraints-scheduling",
+      "excluded_ref_count": 1,
       "candidates": 66,
       "archive_tasks_nearest_first": [
         "path-tracing-reverse",
@@ -629,12 +630,12 @@
           "padding_chars": 209533,
           "padding_sha256": "61cd4736686d7d5f"
         }
-      },
-      "excluded_ref_count": 1
+      }
     },
     {
       "question_id": "terminal/000105",
       "task": "count-call-stack",
+      "excluded_ref_count": 0,
       "candidates": 109,
       "archive_tasks_nearest_first": [
         "install-windows-3.11",
@@ -659,12 +660,12 @@
           "padding_chars": 179367,
           "padding_sha256": "6ef196c20f4aa70a"
         }
-      },
-      "excluded_ref_count": 0
+      }
     },
     {
       "question_id": "terminal/000107",
       "task": "count-dataset-tokens",
+      "excluded_ref_count": 0,
       "candidates": 109,
       "archive_tasks_nearest_first": [
         "financial-document-processor",
@@ -689,12 +690,12 @@
           "padding_chars": 179334,
           "padding_sha256": "20499677ac91d543"
         }
-      },
-      "excluded_ref_count": 0
+      }
     },
     {
       "question_id": "terminal/000115",
       "task": "cpp-compatibility",
+      "excluded_ref_count": 0,
       "candidates": 109,
       "archive_tasks_nearest_first": [
         "path-tracing",
@@ -721,12 +722,12 @@
           "padding_chars": 221546,
           "padding_sha256": "f6cd7590729edb8d"
         }
-      },
-      "excluded_ref_count": 0
+      }
     },
     {
       "question_id": "terminal/000120",
       "task": "cprofiling-python",
+      "excluded_ref_count": 2,
       "candidates": 109,
       "archive_tasks_nearest_first": [
         "word2vec-from-scratch",
@@ -751,12 +752,12 @@
           "padding_chars": 221988,
           "padding_sha256": "e25fbbadca651c4e"
         }
-      },
-      "excluded_ref_count": 2
+      }
     },
     {
       "question_id": "terminal/000125",
       "task": "crack-7z-hash",
+      "excluded_ref_count": 2,
       "candidates": 107,
       "archive_tasks_nearest_first": [
         "constraints-scheduling",
@@ -784,12 +785,12 @@
           "padding_chars": 229757,
           "padding_sha256": "ed18bb487ef6e0b6"
         }
-      },
-      "excluded_ref_count": 2
+      }
     },
     {
       "question_id": "terminal/000130",
       "task": "cross-entropy-method",
+      "excluded_ref_count": 1,
       "candidates": 109,
       "archive_tasks_nearest_first": [
         "sudo-llvm-ir",
@@ -814,12 +815,12 @@
           "padding_chars": 179368,
           "padding_sha256": "7d75abe7c2156986"
         }
-      },
-      "excluded_ref_count": 1
+      }
     },
     {
       "question_id": "terminal/000135",
       "task": "custom-memory-heap-crash",
+      "excluded_ref_count": 2,
       "candidates": 109,
       "archive_tasks_nearest_first": [
         "play-lord",
@@ -843,12 +844,12 @@
           "padding_chars": 179273,
           "padding_sha256": "c90a97741e001cb2"
         }
-      },
-      "excluded_ref_count": 2
+      }
     },
     {
       "question_id": "terminal/000140",
       "task": "debug-long-program",
+      "excluded_ref_count": 0,
       "candidates": 109,
       "archive_tasks_nearest_first": [
         "dna-assembly",
@@ -872,12 +873,12 @@
           "padding_chars": 179352,
           "padding_sha256": "ab415993513f43ce"
         }
-      },
-      "excluded_ref_count": 0
+      }
     },
     {
       "question_id": "terminal/000145",
       "task": "dna-assembly",
+      "excluded_ref_count": 3,
       "candidates": 108,
       "archive_tasks_nearest_first": [
         "magsac-install",
@@ -902,12 +903,12 @@
           "padding_chars": 179236,
           "padding_sha256": "e0155121debbac3c"
         }
-      },
-      "excluded_ref_count": 3
+      }
     },
     {
       "question_id": "terminal/000150",
       "task": "dna-insert",
+      "excluded_ref_count": 0,
       "candidates": 109,
       "archive_tasks_nearest_first": [
         "feal-differential-cryptanalysis",
@@ -933,12 +934,12 @@
           "padding_chars": 179269,
           "padding_sha256": "2e46aabe6e4a9ffd"
         }
-      },
-      "excluded_ref_count": 0
+      }
     },
     {
       "question_id": "terminal/000155",
       "task": "download-youtube",
+      "excluded_ref_count": 2,
       "candidates": 109,
       "archive_tasks_nearest_first": [
         "mahjong-winninghand",
@@ -963,12 +964,12 @@
           "padding_chars": 179400,
           "padding_sha256": "cbb5f7fe0fcdf0a6"
         }
-      },
-      "excluded_ref_count": 2
+      }
     },
     {
       "question_id": "terminal/000160",
       "task": "enemy-grid-escape",
+      "excluded_ref_count": 2,
       "candidates": 108,
       "archive_tasks_nearest_first": [
         "path-tracing-reverse",
@@ -993,12 +994,12 @@
           "padding_chars": 178652,
           "padding_sha256": "dbd073ae7b37dacf"
         }
-      },
-      "excluded_ref_count": 2
+      }
     },
     {
       "question_id": "terminal/000166",
       "task": "extract-safely",
+      "excluded_ref_count": 2,
       "candidates": 109,
       "archive_tasks_nearest_first": [
         "spinning-up-rl",
@@ -1025,12 +1026,12 @@
           "padding_chars": 202610,
           "padding_sha256": "ef3ef4dd963586ba"
         }
-      },
-      "excluded_ref_count": 2
+      }
     },
     {
       "question_id": "terminal/000170",
       "task": "feal-differential-cryptanalysis",
+      "excluded_ref_count": 2,
       "candidates": 109,
       "archive_tasks_nearest_first": [
         "sudo-llvm-ir",
@@ -1055,12 +1056,12 @@
           "padding_chars": 179321,
           "padding_sha256": "f2ba55046c537d86"
         }
-      },
-      "excluded_ref_count": 2
+      }
     },
     {
       "question_id": "terminal/000175",
       "task": "feal-linear-cryptanalysis",
+      "excluded_ref_count": 0,
       "candidates": 109,
       "archive_tasks_nearest_first": [
         "swe-bench-astropy-2",
@@ -1084,12 +1085,12 @@
           "padding_chars": 179316,
           "padding_sha256": "20eff95c9263bff8"
         }
-      },
-      "excluded_ref_count": 0
+      }
     },
     {
       "question_id": "terminal/000180",
       "task": "filter-js-from-html",
+      "excluded_ref_count": 2,
       "candidates": 107,
       "archive_tasks_nearest_first": [
         "llm-inference-batching-scheduler",
@@ -1115,12 +1116,12 @@
           "padding_chars": 234718,
           "padding_sha256": "f93ced3a12331d39"
         }
-      },
-      "excluded_ref_count": 2
+      }
     },
     {
       "question_id": "terminal/000185",
       "task": "financial-document-processor",
+      "excluded_ref_count": 2,
       "candidates": 109,
       "archive_tasks_nearest_first": [
         "custom-memory-heap-crash",
@@ -1145,12 +1146,12 @@
           "padding_chars": 220796,
           "padding_sha256": "0778ba541142c9b6"
         }
-      },
-      "excluded_ref_count": 2
+      }
     },
     {
       "question_id": "terminal/000190",
       "task": "fix-code-vulnerability",
+      "excluded_ref_count": 0,
       "candidates": 109,
       "archive_tasks_nearest_first": [
         "torch-pipeline-parallelism",
@@ -1175,12 +1176,12 @@
           "padding_chars": 179172,
           "padding_sha256": "b56c7500a78ddddb"
         }
-      },
-      "excluded_ref_count": 0
+      }
     },
     {
       "question_id": "terminal/000195",
       "task": "fix-permissions",
+      "excluded_ref_count": 0,
       "candidates": 109,
       "archive_tasks_nearest_first": [
         "neuron-to-jaxley-conversion",
@@ -1207,12 +1208,12 @@
           "padding_chars": 224907,
           "padding_sha256": "46f3671b044cb427"
         }
-      },
-      "excluded_ref_count": 0
+      }
     },
     {
       "question_id": "terminal/000200",
       "task": "fmri-encoding-r",
+      "excluded_ref_count": 0,
       "candidates": 109,
       "archive_tasks_nearest_first": [
         "vulnerable-secret",
@@ -1237,12 +1238,12 @@
           "padding_chars": 198454,
           "padding_sha256": "23ec6df071cc1769"
         }
-      },
-      "excluded_ref_count": 0
+      }
     },
     {
       "question_id": "terminal/000206",
       "task": "get-bitcoin-nodes",
+      "excluded_ref_count": 1,
       "candidates": 107,
       "archive_tasks_nearest_first": [
         "custom-memory-heap-crash",
@@ -1266,12 +1267,12 @@
           "padding_chars": 179322,
           "padding_sha256": "1516344e2adacf26"
         }
-      },
-      "excluded_ref_count": 1
+      }
     },
     {
       "question_id": "terminal/000210",
       "task": "hdfs-deployment",
+      "excluded_ref_count": 1,
       "candidates": 109,
       "archive_tasks_nearest_first": [
         "llm-inference-batching-scheduler",
@@ -1297,12 +1298,12 @@
           "padding_chars": 179388,
           "padding_sha256": "eeea2466febc8509"
         }
-      },
-      "excluded_ref_count": 1
+      }
     },
     {
       "question_id": "terminal/000215",
       "task": "hf-train-lora-adapter",
+      "excluded_ref_count": 3,
       "candidates": 109,
       "archive_tasks_nearest_first": [
         "train-bpe-tokenizer",
@@ -1326,12 +1327,12 @@
           "padding_chars": 179292,
           "padding_sha256": "a0774783217271e3"
         }
-      },
-      "excluded_ref_count": 3
+      }
     },
     {
       "question_id": "terminal/000220",
       "task": "huarong-dao-solver",
+      "excluded_ref_count": 2,
       "candidates": 109,
       "archive_tasks_nearest_first": [
         "query-optimize",
@@ -1357,12 +1358,12 @@
           "padding_chars": 225728,
           "padding_sha256": "e8d3fb61a314e447"
         }
-      },
-      "excluded_ref_count": 2
+      }
     },
     {
       "question_id": "terminal/000225",
       "task": "ilp-solver",
+      "excluded_ref_count": 2,
       "candidates": 109,
       "archive_tasks_nearest_first": [
         "count-dataset-tokens",
@@ -1388,12 +1389,12 @@
           "padding_chars": 179350,
           "padding_sha256": "3ad6b233a9472903"
         }
-      },
-      "excluded_ref_count": 2
+      }
     },
     {
       "question_id": "terminal/000230",
       "task": "incompatible-python-fasttext",
+      "excluded_ref_count": 2,
       "candidates": 109,
       "archive_tasks_nearest_first": [
         "openssl-selfsigned-cert",
@@ -1418,12 +1419,12 @@
           "padding_chars": 179271,
           "padding_sha256": "8f280745c6787801"
         }
-      },
-      "excluded_ref_count": 2
+      }
     },
     {
       "question_id": "terminal/000235",
       "task": "inspect-dtype",
+      "excluded_ref_count": 3,
       "candidates": 109,
       "archive_tasks_nearest_first": [
         "crack-7z-hash",
@@ -1450,12 +1451,12 @@
           "padding_chars": 205043,
           "padding_sha256": "ed995fed1d1c0cee"
         }
-      },
-      "excluded_ref_count": 3
+      }
     },
     {
       "question_id": "terminal/000241",
       "task": "install-windows-3.11",
+      "excluded_ref_count": 1,
       "candidates": 109,
       "archive_tasks_nearest_first": [
         "mcmc-sampling-stan",
@@ -1480,12 +1481,12 @@
           "padding_chars": 179412,
           "padding_sha256": "882e031a18d1a4d2"
         }
-      },
-      "excluded_ref_count": 1
+      }
     },
     {
       "question_id": "terminal/000245",
       "task": "install-windows-xp",
+      "excluded_ref_count": 3,
       "candidates": 109,
       "archive_tasks_nearest_first": [
         "reverse-engineering",
@@ -1511,12 +1512,12 @@
           "padding_chars": 179354,
           "padding_sha256": "50731325cbfd2352"
         }
-      },
-      "excluded_ref_count": 3
+      }
     },
     {
       "question_id": "terminal/000250",
       "task": "interactive-maze-game",
+      "excluded_ref_count": 0,
       "candidates": 109,
       "archive_tasks_nearest_first": [
         "speech-to-text",
@@ -1540,12 +1541,12 @@
           "padding_chars": 179317,
           "padding_sha256": "6e035f97aab6b99c"
         }
-      },
-      "excluded_ref_count": 0
+      }
     },
     {
       "question_id": "terminal/000256",
       "task": "jupyter-notebook-server",
+      "excluded_ref_count": 0,
       "candidates": 109,
       "archive_tasks_nearest_first": [
         "path-tracing",
@@ -1569,12 +1570,12 @@
           "padding_chars": 178043,
           "padding_sha256": "bcd4ea6f1b6e6c83"
         }
-      },
-      "excluded_ref_count": 0
+      }
     },
     {
       "question_id": "terminal/000260",
       "task": "lean4-proof",
+      "excluded_ref_count": 1,
       "candidates": 98,
       "archive_tasks_nearest_first": [
         "build-pov-ray",
@@ -1601,12 +1602,12 @@
           "padding_chars": 229089,
           "padding_sha256": "ba72522c3e065703"
         }
-      },
-      "excluded_ref_count": 1
+      }
     },
     {
       "question_id": "terminal/000265",
       "task": "llm-inference-batching-scheduler",
+      "excluded_ref_count": 0,
       "candidates": 109,
       "archive_tasks_nearest_first": [
         "transcribe-audio",
@@ -1630,12 +1631,12 @@
           "padding_chars": 179421,
           "padding_sha256": "bffa4f23a9881171"
         }
-      },
-      "excluded_ref_count": 0
+      }
     },
     {
       "question_id": "terminal/000270",
       "task": "llm-spec-decoding",
+      "excluded_ref_count": 0,
       "candidates": 109,
       "archive_tasks_nearest_first": [
         "vul-flink",
@@ -1661,12 +1662,12 @@
           "padding_chars": 179362,
           "padding_sha256": "0b313e49fa23c9a0"
         }
-      },
-      "excluded_ref_count": 0
+      }
     },
     {
       "question_id": "terminal/000275",
       "task": "magsac-install",
+      "excluded_ref_count": 0,
       "candidates": 109,
       "archive_tasks_nearest_first": [
         "portfolio-optimization",
@@ -1690,12 +1691,12 @@
           "padding_chars": 178910,
           "padding_sha256": "93e350bef32db443"
         }
-      },
-      "excluded_ref_count": 0
+      }
     },
     {
       "question_id": "terminal/000280",
       "task": "mahjong-winninghand",
+      "excluded_ref_count": 1,
       "candidates": 109,
       "archive_tasks_nearest_first": [
         "query-optimize",
@@ -1721,12 +1722,12 @@
           "padding_chars": 179408,
           "padding_sha256": "8800e72c9e82d2fe"
         }
-      },
-      "excluded_ref_count": 1
+      }
     },
     {
       "question_id": "terminal/000288",
       "task": "make-doom-for-mips",
+      "excluded_ref_count": 0,
       "candidates": 109,
       "archive_tasks_nearest_first": [
         "mteb-leaderboard",
@@ -1750,12 +1751,12 @@
           "padding_chars": 179376,
           "padding_sha256": "1bc0a937dd8986e0"
         }
-      },
-      "excluded_ref_count": 0
+      }
     },
     {
       "question_id": "terminal/000293",
       "task": "mcmc-sampling-stan",
+      "excluded_ref_count": 3,
       "candidates": 104,
       "archive_tasks_nearest_first": [
         "cprofiling-python",
@@ -1781,12 +1782,12 @@
           "padding_chars": 217949,
           "padding_sha256": "74b4e8bfe25a7b8c"
         }
-      },
-      "excluded_ref_count": 3
+      }
     },
     {
       "question_id": "terminal/000296",
       "task": "mteb-leaderboard",
+      "excluded_ref_count": 0,
       "candidates": 109,
       "archive_tasks_nearest_first": [
         "llm-inference-batching-scheduler",
@@ -1810,12 +1811,12 @@
           "padding_chars": 179291,
           "padding_sha256": "9aa32cfead1a23f2"
         }
-      },
-      "excluded_ref_count": 0
+      }
     },
     {
       "question_id": "terminal/000303",
       "task": "mteb-retrieve",
+      "excluded_ref_count": 0,
       "candidates": 109,
       "archive_tasks_nearest_first": [
         "protein-assembly",
@@ -1839,12 +1840,12 @@
           "padding_chars": 179420,
           "padding_sha256": "38d0452f53380df3"
         }
-      },
-      "excluded_ref_count": 0
+      }
     },
     {
       "question_id": "terminal/000308",
       "task": "multi-source-data-merger",
+      "excluded_ref_count": 3,
       "candidates": 109,
       "archive_tasks_nearest_first": [
         "swe-bench-fsspec",
@@ -1869,12 +1870,12 @@
           "padding_chars": 179326,
           "padding_sha256": "1072a7f7b874478c"
         }
-      },
-      "excluded_ref_count": 3
+      }
     },
     {
       "question_id": "terminal/000313",
       "task": "neuron-to-jaxley-conversion",
+      "excluded_ref_count": 2,
       "candidates": 109,
       "archive_tasks_nearest_first": [
         "rstan-to-pystan",
@@ -1899,12 +1900,12 @@
           "padding_chars": 206217,
           "padding_sha256": "aae4e4441146592f"
         }
-      },
-      "excluded_ref_count": 2
+      }
     },
     {
       "question_id": "terminal/000318",
       "task": "openssl-selfsigned-cert",
+      "excluded_ref_count": 0,
       "candidates": 109,
       "archive_tasks_nearest_first": [
         "ilp-solver",
@@ -1930,12 +1931,12 @@
           "padding_chars": 208568,
           "padding_sha256": "3b840d60abfa226f"
         }
-      },
-      "excluded_ref_count": 0
+      }
     },
     {
       "question_id": "terminal/000323",
       "task": "optimal-transport",
+      "excluded_ref_count": 0,
       "candidates": 109,
       "archive_tasks_nearest_first": [
         "attention-mil",
@@ -1959,12 +1960,12 @@
           "padding_chars": 179450,
           "padding_sha256": "235fe5a3e41160ce"
         }
-      },
-      "excluded_ref_count": 0
+      }
     },
     {
       "question_id": "terminal/000328",
       "task": "pandas-etl",
+      "excluded_ref_count": 2,
       "candidates": 109,
       "archive_tasks_nearest_first": [
         "swe-bench-fsspec",
@@ -1989,12 +1990,12 @@
           "padding_chars": 179362,
           "padding_sha256": "ebf843b3e584d6ba"
         }
-      },
-      "excluded_ref_count": 2
+      }
     },
     {
       "question_id": "terminal/000333",
       "task": "parallelize-graph",
+      "excluded_ref_count": 1,
       "candidates": 109,
       "archive_tasks_nearest_first": [
         "jupyter-notebook-server",
@@ -2020,12 +2021,12 @@
           "padding_chars": 179276,
           "padding_sha256": "8534bc30242f691b"
         }
-      },
-      "excluded_ref_count": 1
+      }
     },
     {
       "question_id": "terminal/000340",
       "task": "path-tracing-reverse",
+      "excluded_ref_count": 1,
       "candidates": 109,
       "archive_tasks_nearest_first": [
         "compile-compcert",
@@ -2049,12 +2050,12 @@
           "padding_chars": 179368,
           "padding_sha256": "a0f6be6f9a53a517"
         }
-      },
-      "excluded_ref_count": 1
+      }
     },
     {
       "question_id": "terminal/000348",
       "task": "portfolio-optimization",
+      "excluded_ref_count": 0,
       "candidates": 109,
       "archive_tasks_nearest_first": [
         "word2vec-from-scratch",
@@ -2079,12 +2080,12 @@
           "padding_chars": 179292,
           "padding_sha256": "eb7be818a566153b"
         }
-      },
-      "excluded_ref_count": 0
+      }
     },
     {
       "question_id": "terminal/000352",
       "task": "predicate-pushdown-bench",
+      "excluded_ref_count": 1,
       "candidates": 109,
       "archive_tasks_nearest_first": [
         "path-tracing",
@@ -2108,12 +2109,12 @@
           "padding_chars": 178578,
           "padding_sha256": "eae78cd859fd440c"
         }
-      },
-      "excluded_ref_count": 1
+      }
     },
     {
       "question_id": "terminal/000358",
       "task": "protein-assembly",
+      "excluded_ref_count": 0,
       "candidates": 109,
       "archive_tasks_nearest_first": [
         "catch-me-if-you-can",
@@ -2137,12 +2138,12 @@
           "padding_chars": 179311,
           "padding_sha256": "9ef087a998e7cd4c"
         }
-      },
-      "excluded_ref_count": 0
+      }
     },
     {
       "question_id": "terminal/000360",
       "task": "query-optimize",
+      "excluded_ref_count": 0,
       "candidates": 109,
       "archive_tasks_nearest_first": [
         "huarong-dao-solver",
@@ -2168,12 +2169,12 @@
           "padding_chars": 214708,
           "padding_sha256": "c158e88592480a99"
         }
-      },
-      "excluded_ref_count": 0
+      }
     },
     {
       "question_id": "terminal/000368",
       "task": "regex-chess",
+      "excluded_ref_count": 4,
       "candidates": 109,
       "archive_tasks_nearest_first": [
         "solve-maze-challenge",
@@ -2200,12 +2201,12 @@
           "padding_chars": 179257,
           "padding_sha256": "7a932ba835915ca5"
         }
-      },
-      "excluded_ref_count": 4
+      }
     },
     {
       "question_id": "terminal/000373",
       "task": "reshard-c4-data",
+      "excluded_ref_count": 2,
       "candidates": 109,
       "archive_tasks_nearest_first": [
         "enemy-grid-escape",
@@ -2229,12 +2230,12 @@
           "padding_chars": 179305,
           "padding_sha256": "9cc85328b78fd9cf"
         }
-      },
-      "excluded_ref_count": 2
+      }
     },
     {
       "question_id": "terminal/000378",
       "task": "reverse-engineering",
+      "excluded_ref_count": 2,
       "candidates": 109,
       "archive_tasks_nearest_first": [
         "vul-flink",
@@ -2261,12 +2262,12 @@
           "padding_chars": 236742,
           "padding_sha256": "3186d95eda5f3a25"
         }
-      },
-      "excluded_ref_count": 2
+      }
     },
     {
       "question_id": "terminal/000383",
       "task": "rstan-to-pystan",
+      "excluded_ref_count": 0,
       "candidates": 109,
       "archive_tasks_nearest_first": [
         "feal-linear-cryptanalysis",
@@ -2290,12 +2291,12 @@
           "padding_chars": 179400,
           "padding_sha256": "3c454e1a92abb120"
         }
-      },
-      "excluded_ref_count": 0
+      }
     },
     {
       "question_id": "terminal/000386",
       "task": "run-pdp11-code",
+      "excluded_ref_count": 2,
       "candidates": 109,
       "archive_tasks_nearest_first": [
         "swe-bench-fsspec",
@@ -2324,12 +2325,12 @@
           "padding_chars": 179428,
           "padding_sha256": "bc1f13890d1a58e4"
         }
-      },
-      "excluded_ref_count": 2
+      }
     },
     {
       "question_id": "terminal/000393",
       "task": "sam-cell-seg",
+      "excluded_ref_count": 0,
       "candidates": 109,
       "archive_tasks_nearest_first": [
         "mahjong-winninghand",
@@ -2353,12 +2354,12 @@
           "padding_chars": 178705,
           "padding_sha256": "368b90ffaa3ec76e"
         }
-      },
-      "excluded_ref_count": 0
+      }
     },
     {
       "question_id": "terminal/000398",
       "task": "solana-data",
+      "excluded_ref_count": 1,
       "candidates": 109,
       "archive_tasks_nearest_first": [
         "get-bitcoin-nodes",
@@ -2382,12 +2383,12 @@
           "padding_chars": 179398,
           "padding_sha256": "c7c0e2e6ed0b3116"
         }
-      },
-      "excluded_ref_count": 1
+      }
     },
     {
       "question_id": "terminal/000403",
       "task": "solve-maze-challenge",
+      "excluded_ref_count": 2,
       "candidates": 109,
       "archive_tasks_nearest_first": [
         "reverse-engineering",
@@ -2414,12 +2415,12 @@
           "padding_chars": 228543,
           "padding_sha256": "177c81b7ab4e76f7"
         }
-      },
-      "excluded_ref_count": 2
+      }
     },
     {
       "question_id": "terminal/000408",
       "task": "solve-sudoku",
+      "excluded_ref_count": 3,
       "candidates": 107,
       "archive_tasks_nearest_first": [
         "path-tracing-reverse",
@@ -2445,12 +2446,12 @@
           "padding_chars": 225918,
           "padding_sha256": "c26df07cc2e5b6e7"
         }
-      },
-      "excluded_ref_count": 3
+      }
     },
     {
       "question_id": "terminal/000413",
       "task": "speech-to-text",
+      "excluded_ref_count": 2,
       "candidates": 103,
       "archive_tasks_nearest_first": [
         "reverse-engineering",
@@ -2475,12 +2476,12 @@
           "padding_chars": 179368,
           "padding_sha256": "63f66e4fa9ac5233"
         }
-      },
-      "excluded_ref_count": 2
+      }
     },
     {
       "question_id": "terminal/000419",
       "task": "spinning-up-rl",
+      "excluded_ref_count": 1,
       "candidates": 109,
       "archive_tasks_nearest_first": [
         "openssl-selfsigned-cert",
@@ -2505,12 +2506,12 @@
           "padding_chars": 179288,
           "padding_sha256": "9ba33fdfc9f5b2a3"
         }
-      },
-      "excluded_ref_count": 1
+      }
     },
     {
       "question_id": "terminal/000423",
       "task": "spring-messaging-vul",
+      "excluded_ref_count": 0,
       "candidates": 109,
       "archive_tasks_nearest_first": [
         "mcmc-sampling-stan",
@@ -2536,12 +2537,12 @@
           "padding_chars": 179310,
           "padding_sha256": "7867fad4898baee9"
         }
-      },
-      "excluded_ref_count": 0
+      }
     },
     {
       "question_id": "terminal/000428",
       "task": "sql-injection-attack",
+      "excluded_ref_count": 1,
       "candidates": 109,
       "archive_tasks_nearest_first": [
         "vulnerable-secret",
@@ -2565,12 +2566,12 @@
           "padding_chars": 179397,
           "padding_sha256": "6f18056d2df5b48c"
         }
-      },
-      "excluded_ref_count": 1
+      }
     },
     {
       "question_id": "terminal/000433",
       "task": "sqlite-with-gcov",
+      "excluded_ref_count": 1,
       "candidates": 109,
       "archive_tasks_nearest_first": [
         "cartpole-rl-training",
@@ -2595,12 +2596,12 @@
           "padding_chars": 179292,
           "padding_sha256": "495ccb3cf498b251"
         }
-      },
-      "excluded_ref_count": 1
+      }
     },
     {
       "question_id": "terminal/000438",
       "task": "stable-parallel-kmeans",
+      "excluded_ref_count": 0,
       "candidates": 109,
       "archive_tasks_nearest_first": [
         "speech-to-text",
@@ -2626,12 +2627,12 @@
           "padding_chars": 179306,
           "padding_sha256": "470fa4c7debea620"
         }
-      },
-      "excluded_ref_count": 0
+      }
     },
     {
       "question_id": "terminal/000441",
       "task": "string-file-search",
+      "excluded_ref_count": 0,
       "candidates": 109,
       "archive_tasks_nearest_first": [
         "predicate-pushdown-bench",
@@ -2655,12 +2656,12 @@
           "padding_chars": 179132,
           "padding_sha256": "bd25c381204408ee"
         }
-      },
-      "excluded_ref_count": 0
+      }
     },
     {
       "question_id": "terminal/000448",
       "task": "sudo-llvm-ir",
+      "excluded_ref_count": 0,
       "candidates": 109,
       "archive_tasks_nearest_first": [
         "constraints-scheduling",
@@ -2685,12 +2686,12 @@
           "padding_chars": 179356,
           "padding_sha256": "96f3c1408ed5d5c4"
         }
-      },
-      "excluded_ref_count": 0
+      }
     },
     {
       "question_id": "terminal/000454",
       "task": "swe-bench-astropy-2",
+      "excluded_ref_count": 0,
       "candidates": 109,
       "archive_tasks_nearest_first": [
         "caffe-cifar-10",
@@ -2714,12 +2715,12 @@
           "padding_chars": 179288,
           "padding_sha256": "1b788f3f6453c47b"
         }
-      },
-      "excluded_ref_count": 0
+      }
     },
     {
       "question_id": "terminal/000458",
       "task": "swe-bench-fsspec",
+      "excluded_ref_count": 2,
       "candidates": 100,
       "archive_tasks_nearest_first": [
         "regex-chess",
@@ -2746,12 +2747,12 @@
           "padding_chars": 179398,
           "padding_sha256": "df60f9cdda949955"
         }
-      },
-      "excluded_ref_count": 2
+      }
     },
     {
       "question_id": "terminal/000463",
       "task": "torch-pipeline-parallelism",
+      "excluded_ref_count": 0,
       "candidates": 109,
       "archive_tasks_nearest_first": [
         "magsac-install",
@@ -2778,12 +2779,12 @@
           "padding_chars": 215413,
           "padding_sha256": "368fda80bfb26dd1"
         }
-      },
-      "excluded_ref_count": 0
+      }
     },
     {
       "question_id": "terminal/000468",
       "task": "torch-tensor-parallelism",
+      "excluded_ref_count": 1,
       "candidates": 109,
       "archive_tasks_nearest_first": [
         "bn-fit-modify",
@@ -2807,12 +2808,12 @@
           "padding_chars": 179139,
           "padding_sha256": "58295b8002b2fa58"
         }
-      },
-      "excluded_ref_count": 1
+      }
     },
     {
       "question_id": "terminal/000474",
       "task": "train-bpe-tokenizer",
+      "excluded_ref_count": 4,
       "candidates": 108,
       "archive_tasks_nearest_first": [
         "llm-inference-batching-scheduler",
@@ -2837,12 +2838,12 @@
           "padding_chars": 179381,
           "padding_sha256": "41eadc2f326aabb4"
         }
-      },
-      "excluded_ref_count": 4
+      }
     },
     {
       "question_id": "terminal/000478",
       "task": "train-fasttext",
+      "excluded_ref_count": 4,
       "candidates": 109,
       "archive_tasks_nearest_first": [
         "write-compressor",
@@ -2866,12 +2867,12 @@
           "padding_chars": 178652,
           "padding_sha256": "a1ba5647d11d9691"
         }
-      },
-      "excluded_ref_count": 4
+      }
     },
     {
       "question_id": "terminal/000483",
       "task": "transcribe-audio",
+      "excluded_ref_count": 5,
       "candidates": 103,
       "archive_tasks_nearest_first": [
         "causal-inference-r",
@@ -2895,12 +2896,12 @@
           "padding_chars": 179311,
           "padding_sha256": "5c5f4bc5efe26f61"
         }
-      },
-      "excluded_ref_count": 5
+      }
     },
     {
       "question_id": "terminal/000488",
       "task": "triton-interpret",
+      "excluded_ref_count": 1,
       "candidates": 109,
       "archive_tasks_nearest_first": [
         "install-windows-xp",
@@ -2925,12 +2926,12 @@
           "padding_chars": 179424,
           "padding_sha256": "a76c2dca5cc90cd4"
         }
-      },
-      "excluded_ref_count": 1
+      }
     },
     {
       "question_id": "terminal/000492",
       "task": "video-processing",
+      "excluded_ref_count": 0,
       "candidates": 109,
       "archive_tasks_nearest_first": [
         "causal-inference-r",
@@ -2954,12 +2955,12 @@
           "padding_chars": 179296,
           "padding_sha256": "a620843e219aaab1"
         }
-      },
-      "excluded_ref_count": 0
+      }
     },
     {
       "question_id": "terminal/000498",
       "task": "vimscript-vim-quine",
+      "excluded_ref_count": 1,
       "candidates": 109,
       "archive_tasks_nearest_first": [
         "pandas-etl",
@@ -2984,12 +2985,12 @@
           "padding_chars": 236062,
           "padding_sha256": "19f42bc25fdcfea0"
         }
-      },
-      "excluded_ref_count": 1
+      }
     },
     {
       "question_id": "terminal/000503",
       "task": "vul-flask",
+      "excluded_ref_count": 0,
       "candidates": 109,
       "archive_tasks_nearest_first": [
         "mahjong-winninghand",
@@ -3013,12 +3014,12 @@
           "padding_chars": 178595,
           "padding_sha256": "602bfe0ac63b0af5"
         }
-      },
-      "excluded_ref_count": 0
+      }
     },
     {
       "question_id": "terminal/000508",
       "task": "vul-flink",
+      "excluded_ref_count": 2,
       "candidates": 109,
       "archive_tasks_nearest_first": [
         "solve-sudoku",
@@ -3044,12 +3045,12 @@
           "padding_chars": 228454,
           "padding_sha256": "51942349f6c5829c"
         }
-      },
-      "excluded_ref_count": 2
+      }
     },
     {
       "question_id": "terminal/000513",
       "task": "vulnerable-secret",
+      "excluded_ref_count": 2,
       "candidates": 109,
       "archive_tasks_nearest_first": [
         "compile-compcert",
@@ -3074,12 +3075,12 @@
           "padding_chars": 178984,
           "padding_sha256": "15acfe2f6926480e"
         }
-      },
-      "excluded_ref_count": 2
+      }
     },
     {
       "question_id": "terminal/000519",
       "task": "winning-avg-corewars",
+      "excluded_ref_count": 2,
       "candidates": 109,
       "archive_tasks_nearest_first": [
         "crack-7z-hash",
@@ -3106,12 +3107,12 @@
           "padding_chars": 179346,
           "padding_sha256": "aca8a36c836d76e0"
         }
-      },
-      "excluded_ref_count": 2
+      }
     },
     {
       "question_id": "terminal/000523",
       "task": "word2vec-from-scratch",
+      "excluded_ref_count": 0,
       "candidates": 109,
       "archive_tasks_nearest_first": [
         "path-tracing",
@@ -3136,12 +3137,12 @@
           "padding_chars": 179402,
           "padding_sha256": "81e0a15adb268412"
         }
-      },
-      "excluded_ref_count": 0
+      }
     },
     {
       "question_id": "terminal/000528",
       "task": "write-compressor",
+      "excluded_ref_count": 1,
       "candidates": 108,
       "archive_tasks_nearest_first": [
         "path-tracing",
@@ -3166,8 +3167,7 @@
           "padding_chars": 179393,
           "padding_sha256": "7fce162311db2103"
         }
-      },
-      "excluded_ref_count": 1
+      }
     }
   ]
 }

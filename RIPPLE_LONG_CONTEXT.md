@@ -119,6 +119,9 @@ The harness changes this study needs are in [`patches/`](patches/), applied on t
 host pinning with fallbacks off; and a record of the serving host (`served_by`) plus the sampling settings
 in results and manifests. HalluWorld's test suite passes with them applied (180 passed, 8 skipped).
 
+The probe bank is gated, so the padded probes aren't committed. The first command rebuilds them from your
+own copy; `padded/padding_manifest.json` has the checksums to compare against.
+
 ```bash
 python3 build_padded_probes.py                                   # writes padded/*.jsonl.gz + manifest
 python3 run_padded.py padded/uncertainty_240kchars.jsonl.gz \

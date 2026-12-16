@@ -16,3 +16,6 @@ RESULTS_SUMMARY.md
 
 # local dev checks (smoke tests), not part of the published results
 scratch/
+
+# full HalluWorld probes (gated dataset): rebuild with build_padded_probes.py, never commit
+padded/*.jsonl.gz

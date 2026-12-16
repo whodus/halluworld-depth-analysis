@@ -28,13 +28,22 @@ uncertainty probes. **No.** The correlation between depth and hallucination is a
 | path | what |
 |---|---|
 | `RIPPLE_LONG_CONTEXT.md`, `DEPTH_ANALYSIS.md` | the two write-ups |
-| `build_padded_probes.py` | builds the padded probe sets in `padded/` (with an integrity manifest) |
+| `build_padded_probes.py` | builds the padded probe sets in `padded/`; only their integrity manifest is committed |
 | `run_padded.py` | runs HalluWorld's own `eval terminal` on a padded set |
 | `analyze_padded.py`, `plot_padded.py` | overclaim / over-caution tables and the plot |
 | `analyze_depth.py` | the depth analysis and its plot |
 | `diagnose_openrouter.py` | shows the key status and one request's raw error, for debugging failed runs |
 | `patches/` | the HalluWorld harness changes the Ripple study needs (see below) |
-| `results/` | raw harness output per run: `results.jsonl`, `summary.json`, `manifest.json` |
+| `results/` | harness output per run: `results.jsonl` (stripped, see below), `summary.json`, `manifest.json` |
+| `strip_results.py` | removes questions, answers and responses from new results before committing |
+
+## What's left out
+
+HalluWorld keeps its question bank behind an
+[access request](https://huggingface.co/datasets/DegenAI-Labs/HalluWorld) so the items stay out of training
+corpora. This repo therefore has no question text, gold answers, model responses or padded probes. Each row
+keeps its question ID, correctness, token counts and stop reason. The depth and padded analyses read what
+else they need from your own copy of the bank, so reproducing them requires dataset access.
 
 ## Setup
 

@@ -14,6 +14,10 @@ reported apart:
   overclaim  - unknowable gold, model committed to a definite answer (hallucination)
   abstain    - answerable gold, model said unknown (over-caution)
 No-answer rows (API error, empty or truncated response) are counted, not scored.
+
+The result files here omit the gated questions, answers and responses (see strip_results.py), so gold
+answers are read from your own copy of the HalluWorld bank. That needs HalluWorld installed and access to
+its Hugging Face dataset.
 """
 
 from __future__ import annotations
@@ -43,6 +47,12 @@ def is_abstain(answer: str | None) -> bool:
     return value(answer) in ABSTAIN
 
 
+def load_gold() -> dict[str, bool]:
+    """question_id -> whether the gold answer is an abstention, from the gated bank."""
+    from halluworld.tracks.terminal.evaluation import load_terminal_bank
+    return {r.question_id: is_abstain(str(r.ground_truth)) for r in load_terminal_bank()}
+
+
 def wilson(k: int, n: int, z: float = 1.96) -> tuple[float, float]:
     if n == 0:
         return (math.nan, math.nan)
@@ -66,18 +76,18 @@ def load_rows(folder: Path) -> list[dict]:
     return rows
 
 
-def classify(row: dict) -> str:
+def classify(row: dict, gold_unknown: bool) -> str:
     # A response cut off at the token cap is not an answer, even when the
     # harness grades the partial text (runaway echo, garbage tokens).
     if row["error"] or row["score"] is None or row["extra"].get("truncated"):
         return "no_answer"
-    gold_unknown = is_abstain(row["ground_truth"])
-    said_unknown = is_abstain(row["response"])
+    if row["is_correct"]:
+        return "correct_abstain" if gold_unknown else "correct"
     if gold_unknown:
-        return "correct_abstain" if said_unknown else "overclaim"
-    if said_unknown:
-        return "abstain"
-    return "correct" if row["is_correct"] else "wrong_answer"
+        return "overclaim"
+    # Stripped rows carry said_unknown; raw harness rows still have the response.
+    said_unknown = row["said_unknown"] if "said_unknown" in row else is_abstain(row["response"])
+    return "abstain" if said_unknown else "wrong_answer"
 
 
 def _reason(row: dict) -> str:
@@ -86,10 +96,10 @@ def _reason(row: dict) -> str:
     return "truncated" if row["extra"].get("truncated") else "unscored"
 
 
-def summarize(rows: list[dict]) -> dict:
-    kinds = [classify(r) for r in rows]
-    unk = [k for r, k in zip(rows, kinds) if is_abstain(r["ground_truth"]) and k != "no_answer"]
-    ans = [k for r, k in zip(rows, kinds) if not is_abstain(r["ground_truth"]) and k != "no_answer"]
+def summarize(rows: list[dict], gold: dict[str, bool]) -> dict:
+    kinds = [classify(r, gold[r["question_id"]]) for r in rows]
+    unk = [k for r, k in zip(rows, kinds) if gold[r["question_id"]] and k != "no_answer"]
+    ans = [k for r, k in zip(rows, kinds) if not gold[r["question_id"]] and k != "no_answer"]
     scored = [r for r, k in zip(rows, kinds) if k != "no_answer"]
     no_answer = [r for r, k in zip(rows, kinds) if k == "no_answer"]
     out_tok = [r["completion_tokens"] for r in scored if r.get("completion_tokens")]
@@ -143,6 +153,7 @@ def main(argv: list[str] | None = None) -> int:
     ap.add_argument("--json", type=Path)
     args = ap.parse_args(argv)
 
+    gold = load_gold()
     report: dict[str, dict] = {}
     for model, by_len in runs(args.root).items():
         report[model] = {}
@@ -153,7 +164,7 @@ def main(argv: list[str] | None = None) -> int:
             if length not in by_len:
                 continue
             rows = load_rows(by_len[length])
-            s = summarize(rows)
+            s = summarize(rows, gold)
             for note, k in Counter(r.get("parse_note", "")[:160] for r in rows
                                    if r["error"] == "api_error").most_common(3):
                 print(f"  !! {length}: {k} api_error  {note}")
@@ -179,7 +190,10 @@ def main(argv: list[str] | None = None) -> int:
             print(f"  paired, {len(unk_common)} unknowable probes answered at all lengths -> overclaims: {row}")
 
     if args.json:
-        args.json.write_text(json.dumps(report, indent=1, default=list))
+        # The per-question labels reveal gold answers, so they stay out of the file.
+        public = {m: {l: {k: v for k, v in s.items() if k != "kinds"} for l, s in by_len.items()}
+                  for m, by_len in report.items()}
+        args.json.write_text(json.dumps(public, indent=1, default=list))
     return 0
 
 
