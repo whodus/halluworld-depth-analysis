@@ -1,5 +1,7 @@
 # HalluWorld | When an evaluation silently drops half its test cases
 
+*Independent work by Aiden Park, not affiliated with the HalluWorld authors. The benchmark, questions and original harness are from [HalluWorld](https://github.com/DegenAI-Labs/HalluWorld) by [Liu et al. (2026)](https://arxiv.org/abs/2605.19341). The harness patches, padded-context study and analysis here are mine.*
+
 **A 256-token output limit left 55 of 104 probes unscored in one Claude Haiku 5.5 run.** The missing probes came later in their terminal sessions and were harder on a repeat run. Raising the limit to 2,048 tokens restored full coverage.
 
 I reproduced the terminal uncertainty evaluation from [HalluWorld v0.1.0](https://github.com/DegenAI-Labs/HalluWorld/tree/97067122c82f135b6f7526729a849c5ca031e2da). These probes ask what an agent can conclude from a terminal session, including when the evidence is insufficient. I extended the evaluation harness and ran two studies on trajectory depth and irrelevant context.
@@ -96,3 +98,7 @@ python3 -m pip install -e ../HalluWorld-patched
 ```
 
 Follow the [long-context reproduction steps](RIPPLE_LONG_CONTEXT.md#reproduce) to rebuild variants, run evaluations and regenerate plots. Earlier runs predate serving-host logging. See the individual manifests for recorded settings.
+
+## Credit
+
+This repo builds on *HalluWorld: A Controlled Benchmark for Hallucination via Reference World Models* (Liu, Gangal, Yu, Tao, Singh, Kumar and Feng, 2026, [arXiv:2605.19341](https://arxiv.org/abs/2605.19341)), licensed [CC BY 4.0](https://github.com/DegenAI-Labs/HalluWorld/blob/main/LICENSE). My patches modify their harness. My own code is under the [MIT license](LICENSE).
